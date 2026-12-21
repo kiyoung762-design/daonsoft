@@ -1,0 +1,325 @@
+/* DAONSOFT official website — interactions
+   - KO/EN language toggle
+   - App showcase category tabs + search
+   - Email copy
+   - Sticky header state + mobile navigation
+*/
+(function () {
+  'use strict';
+
+  var STORAGE_KEY = 'daonsoft-lang';
+  var EMAIL = 'kiyoung762@gmail.com';
+  var state = { lang: 'ko', cat: 'all', query: '' };
+
+  var L = {
+    ko: {
+      count: function (n) { return n.toLocaleString('ko-KR') + '개 앱'; },
+      copied: '복사됨',
+      copy: '복사',
+      copyOk: '이메일 주소가 복사되었습니다.',
+      copyFail: '복사에 실패했습니다. 주소를 직접 선택해 복사해 주세요.',
+      menuOpen: '메뉴 열기',
+      menuClose: '메뉴 닫기'
+    },
+    en: {
+      count: function (n) { return n.toLocaleString('en-US') + (n === 1 ? ' app' : ' apps'); },
+      copied: 'Copied',
+      copy: 'Copy',
+      copyOk: 'Email address copied.',
+      copyFail: 'Copy failed. Please select the address and copy it manually.',
+      menuOpen: 'Open menu',
+      menuClose: 'Close menu'
+    }
+  };
+
+  function $(sel, root) { return (root || document).querySelector(sel); }
+  function $all(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+
+  /* ── Language ─────────────────────────────────────────── */
+  function readSavedLang() {
+    try {
+      var v = localStorage.getItem(STORAGE_KEY);
+      if (v === 'ko' || v === 'en') return v;
+    } catch (e) { /* ignore */ }
+    return null;
+  }
+
+  function applyLanguage(lang) {
+    state.lang = lang === 'en' ? 'en' : 'ko';
+    var l = state.lang;
+    document.documentElement.lang = l;
+
+    $all('[data-ko]').forEach(function (el) {
+      var val = el.getAttribute('data-' + l);
+      if (val === null) return;
+      if (el.tagName === 'META') {
+        el.setAttribute('content', val);
+      } else if (el.tagName === 'TITLE') {
+        el.textContent = val;
+      } else {
+        el.textContent = val;
+      }
+    });
+    $all('[data-ph-ko]').forEach(function (el) {
+      var val = el.getAttribute('data-ph-' + l);
+      if (val !== null) el.setAttribute('placeholder', val);
+    });
+    $all('[data-aria-ko]').forEach(function (el) {
+      var val = el.getAttribute('data-aria-' + l);
+      if (val !== null) el.setAttribute('aria-label', val);
+    });
+    $all('[data-alt-ko]').forEach(function (el) {
+      var val = el.getAttribute('data-alt-' + l);
+      if (val !== null) el.setAttribute('alt', val);
+    });
+    var heroLogo = document.getElementById('heroLogo');
+    if (heroLogo) {
+      var logoSrc = heroLogo.getAttribute('data-src-' + l);
+      if (logoSrc && heroLogo.getAttribute('src') !== logoSrc) heroLogo.setAttribute('src', logoSrc);
+    }
+
+    $all('.lang-switch button').forEach(function (btn) {
+      var active = btn.getAttribute('data-lang') === l;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+
+    try { localStorage.setItem(STORAGE_KEY, l); } catch (e) { /* ignore */ }
+
+    updateCopyLabel();
+    updateMenuLabel();
+    refreshFilter();
+    if (statusTimer && copyStatusEl.textContent) {
+      copyStatusEl.textContent = l === 'en' ? L.en.copyOk : L.ko.copyOk;
+    }
+  }
+
+  /* ── Mobile nav ───────────────────────────────────────── */
+  var headerEl = $('.site-header');
+  var menuBtn = $('#menuBtn');
+  var navEl = $('#siteNav');
+
+  function updateMenuLabel() {
+    if (!menuBtn) return;
+    var open = headerEl.classList.contains('nav-open');
+    menuBtn.setAttribute('aria-label', open ? L[state.lang].menuClose : L[state.lang].menuOpen);
+  }
+  function setNavOpen(open) {
+    headerEl.classList.toggle('nav-open', open);
+    if (menuBtn) menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    updateMenuLabel();
+  }
+  if (menuBtn && headerEl) {
+    menuBtn.addEventListener('click', function () {
+      setNavOpen(!headerEl.classList.contains('nav-open'));
+    });
+    if (navEl) {
+      $all('a', navEl).forEach(function (a) {
+        a.addEventListener('click', function () { setNavOpen(false); });
+      });
+    }
+    document.addEventListener('click', function (ev) {
+      if (!headerEl.classList.contains('nav-open')) return;
+      if (headerEl.contains(ev.target)) return;
+      setNavOpen(false);
+    });
+    document.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape' && headerEl.classList.contains('nav-open')) {
+        setNavOpen(false);
+        menuBtn.focus();
+      }
+    });
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 860 && headerEl.classList.contains('nav-open')) setNavOpen(false);
+    });
+  }
+
+  /* ── Sticky header shadow ─────────────────────────────── */
+  function onScroll() {
+    if (!headerEl) return;
+    headerEl.classList.toggle('is-scrolled', window.scrollY > 6);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ── App showcase filter ──────────────────────────────── */
+  var cards = $all('.app-card');
+  var tabs = $all('.tab');
+  var searchInput = $('#appSearch');
+  var searchClear = $('#searchClear');
+  var resultCount = $('#resultCount');
+  var emptyState = $('#emptyState');
+  var resetBtn = $('#resetFilter');
+
+  function matches(card) {
+    var cat = card.getAttribute('data-cat');
+    if (state.cat !== 'all' && cat !== state.cat) return false;
+    var q = state.query.trim().toLowerCase();
+    if (!q) return true;
+    var hay = card.getAttribute('data-search') || '';
+    var tokens = q.split(/\s+/);
+    for (var i = 0; i < tokens.length; i++) {
+      if (hay.indexOf(tokens[i]) === -1) return false;
+    }
+    return true;
+  }
+
+  function refreshFilter() {
+    var visible = 0;
+    cards.forEach(function (card) {
+      var ok = matches(card);
+      card.hidden = !ok;
+      if (ok) visible++;
+    });
+    if (resultCount) resultCount.textContent = L[state.lang].count(visible);
+    if (emptyState) emptyState.hidden = visible !== 0;
+    if (searchClear) searchClear.hidden = state.query.length === 0;
+  }
+
+  function setTab(cat) {
+    state.cat = cat;
+    tabs.forEach(function (t) {
+      var active = t.getAttribute('data-cat') === cat;
+      t.classList.toggle('is-active', active);
+      t.setAttribute('aria-selected', active ? 'true' : 'false');
+      t.tabIndex = active ? 0 : -1;
+    });
+  }
+
+  tabs.forEach(function (t) {
+    t.addEventListener('click', function () {
+      // Choosing a category clears a search that would hide its results
+      if (state.query) {
+        state.query = '';
+        if (searchInput) searchInput.value = '';
+      }
+      setTab(t.getAttribute('data-cat'));
+      refreshFilter();
+    });
+    t.addEventListener('keydown', function (ev) {
+      var idx = tabs.indexOf(t);
+      var next = -1;
+      if (ev.key === 'ArrowRight') next = (idx + 1) % tabs.length;
+      if (ev.key === 'ArrowLeft') next = (idx - 1 + tabs.length) % tabs.length;
+      if (next >= 0) {
+        ev.preventDefault();
+        tabs[next].focus();
+        tabs[next].click();
+      }
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', function () {
+      state.query = searchInput.value;
+      if (state.query.trim()) {
+        // Search across all apps regardless of the current tab
+        if (state.cat !== 'all') setTab('all');
+      }
+      refreshFilter();
+    });
+    searchInput.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape' && searchInput.value) {
+        searchInput.value = '';
+        state.query = '';
+        refreshFilter();
+      }
+    });
+  }
+  if (searchClear && searchInput) {
+    searchClear.addEventListener('click', function () {
+      searchInput.value = '';
+      state.query = '';
+      refreshFilter();
+      searchInput.focus();
+    });
+  }
+  if (resetBtn) {
+    resetBtn.addEventListener('click', function () {
+      state.query = '';
+      if (searchInput) searchInput.value = '';
+      setTab('all');
+      refreshFilter();
+    });
+  }
+
+  /* ── Email copy ───────────────────────────────────────── */
+  var copyBtn = $('#copyEmail');
+  var copyLabelEl = copyBtn ? $('.copy-label', copyBtn) : null;
+  var copyStatusEl = $('#copyStatus');
+  var copied = false;
+  var statusTimer = null;
+  var copiedTimer = null;
+
+  function updateCopyLabel() {
+    if (!copyLabelEl) return;
+    copyLabelEl.textContent = copied ? L[state.lang].copied : L[state.lang].copy;
+    if (copyBtn) copyBtn.setAttribute('aria-label', copied ? L[state.lang].copied : (state.lang === 'en' ? 'Copy email address' : '이메일 주소 복사'));
+  }
+
+  function legacyCopy(text) {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function reportCopy(ok) {
+    if (!copyBtn) return;
+    var l = L[state.lang];
+    if (ok) {
+      copied = true;
+      copyBtn.classList.add('is-copied');
+      updateCopyLabel();
+      if (copyStatusEl) copyStatusEl.textContent = l.copyOk;
+      window.clearTimeout(copiedTimer);
+      copiedTimer = window.setTimeout(function () {
+        copied = false;
+        copyBtn.classList.remove('is-copied');
+        updateCopyLabel();
+      }, 2200);
+    } else {
+      if (copyStatusEl) copyStatusEl.textContent = l.copyFail;
+    }
+    window.clearTimeout(statusTimer);
+    statusTimer = window.setTimeout(function () {
+      if (copyStatusEl) copyStatusEl.textContent = '';
+    }, 4000);
+  }
+
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function () {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(EMAIL).then(function () {
+          reportCopy(true);
+        }).catch(function () {
+          reportCopy(legacyCopy(EMAIL));
+        });
+      } else {
+        reportCopy(legacyCopy(EMAIL));
+      }
+    });
+  }
+
+  /* ── Language switch buttons ──────────────────────────── */
+  $all('.lang-switch button').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      applyLanguage(btn.getAttribute('data-lang'));
+    });
+  });
+
+  /* ── Init ─────────────────────────────────────────────── */
+  setTab('all');
+  applyLanguage(readSavedLang() || 'ko');
+})();

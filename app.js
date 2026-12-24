@@ -9,6 +9,9 @@
 
   var STORAGE_KEY = 'daonsoft-lang';
   var EMAIL = 'kiyoung762@gmail.com';
+  // Dedicated entry pages set data-page-lang on <html>:
+  //   /en/index.html -> "en" (always opens in English; KO goes back to ../)
+  var PAGE_LANG = document.documentElement.getAttribute('data-page-lang');
   var state = { lang: 'ko', cat: 'all', query: '' };
 
   var L = {
@@ -44,7 +47,16 @@
     return null;
   }
 
-  function applyLanguage(lang) {
+  function queryLang() {
+    try {
+      var m = /[?&]lang=(ko|en)(?:&|#|$)/.exec(window.location.search);
+      return m ? m[1] : null;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function applyLanguage(lang, persist) {
     state.lang = lang === 'en' ? 'en' : 'ko';
     var l = state.lang;
     document.documentElement.lang = l;
@@ -84,7 +96,9 @@
       btn.setAttribute('aria-pressed', active ? 'true' : 'false');
     });
 
-    try { localStorage.setItem(STORAGE_KEY, l); } catch (e) { /* ignore */ }
+    if (persist !== false && !PAGE_LANG) {
+      try { localStorage.setItem(STORAGE_KEY, l); } catch (e) { /* ignore */ }
+    }
 
     updateCopyLabel();
     updateMenuLabel();
@@ -315,11 +329,26 @@
   /* ── Language switch buttons ──────────────────────────── */
   $all('.lang-switch button').forEach(function (btn) {
     btn.addEventListener('click', function () {
-      applyLanguage(btn.getAttribute('data-lang'));
+      var target = btn.getAttribute('data-lang');
+      if (PAGE_LANG) {
+        // On a dedicated entry page the other language is its own URL:
+        //   /en/  --KO-->  ../     (and / --EN--> stays an in-page toggle)
+        if (target === PAGE_LANG) return;
+        try { localStorage.setItem(STORAGE_KEY, target); } catch (e) { /* ignore */ }
+        window.location.href = target === 'en' ? 'en/' : '../';
+        return;
+      }
+      applyLanguage(target);
     });
   });
 
   /* ── Init ─────────────────────────────────────────────── */
   setTab('all');
-  applyLanguage(readSavedLang() || 'ko');
+  if (PAGE_LANG === 'en' || PAGE_LANG === 'ko') {
+    applyLanguage(PAGE_LANG, false);
+  } else {
+    var qLang = queryLang();
+    if (qLang) applyLanguage(qLang, false);
+    else applyLanguage(readSavedLang() || 'ko');
+  }
 })();

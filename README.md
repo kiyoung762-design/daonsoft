@@ -5,13 +5,15 @@
 다온소프트의 공식 회사 홈페이지입니다. 별도 빌드 도구 없이 동작하는 정적 사이트로, GitHub Pages에서 바로 서비스합니다.
 
 - 라이브: <https://kiyoung762-design.github.io/daonsoft/>
+- 영문 전용: <https://kiyoung762-design.github.io/daonsoft/en/>
 - 저장소: `kiyoung762-design/daonsoft` (public, GitHub Pages — `main` / root)
 
 ## 구성
 
 | 경로 | 설명 |
 | --- | --- |
-| `index.html` | 홈페이지 본문 (히어로 · 대표 앱 · 전체 앱 · 회사 소개 · 개인정보처리방침 · 문의·사업자 정보 · 푸터) |
+| `index.html` | 홈페이지 본문 (한국어 기본 · 히어로 · 대표 앱 · 전체 앱 · 회사 소개 · 개인정보처리방침 · 문의·사업자 정보 · 푸터) |
+| `en/index.html` | **영문 전용 진입 페이지** (`/en/`) — 첫 로딩부터 100% 영문(정적 HTML에 영문 미리 렌더), `html lang="en"`, 영문 title/OG/canonical, 자산은 `../assets/`·`../styles.css`·`../app.js` 공유 |
 | `styles.css` | 디자인 시스템 (화이트 · 딥 네이비 `#0f172a` · 사파이어 블루 `#1d4ed8` · 시안 민트 `#06b6d4`) |
 | `app.js` | `KO/EN` 전환, 앱 카테고리 탭·검색, 이메일 복사, 모바일 내비게이션, 스크롤 상태 |
 | `assets/logo-combo.png` | 공식 CI 가로형 콤보 (히어로, KO) |
@@ -36,6 +38,7 @@ python3 -m http.server 8000
   - KO: `거창하진 않습니다. 하지만 필요한 건 다 있습니다.`
   - EN: `Nothing grandiose. Just everything you need.`
 - **KO / EN 토글** — 헤더·소개·앱 39종 설명·사업자 정보·푸터가 전환되고, 선택 언어는 브라우저에 기억됩니다 (`localStorage: daonsoft-lang`).
+- **영문 전용 주소 `/en/`** — JS 리다이렉트 없이 첫 화면부터 100% 영문으로 열리는 별도 진입 페이지(Google Play 심사관·해외 방문자용). `en/index.html`의 `KO` 버튼은 `../`(한국어 메인)로 이동하고, 한국어 메인은 `?lang=en` 파라미터로도 영문 표시됩니다. `hreflang`(`ko` ↔ `en` → 상호 연결, `x-default` → `/`) 설정 포함.
 - **대표 앱 6종** — 서식왕 · 세모판 · 사운드ON · 루미 (LUMI) · 급똥 · 현장견적 PRO
 - **전체 앱 39개** — 카테고리 탭(`전체` / `대표·업무` / `생활·유틸` / `글로벌` / `영상·재미`) + 실시간 검색
 - **개인정보처리방침** — `privacy.html` 이 실제로 열리는(HTTP 200) 앱 23종만 링크
@@ -52,6 +55,8 @@ python3 -m http.server 8000
 - **게임 5종**(모찌 캣 머지 · 네온 아머: 웨이브 · 스팟ON · 아레나ON · 스트라이크ON)은 기영님 등록 보류 지시에 따라 **미노출 유지**
 
 ## 앱 정보 갱신 방법
+
+> `en/index.html`은 `index.html`의 구조·`data-ko`/`data-en` 쌍을 그대로 재사용해 만든 영문 프리렌더입니다. 문구를 고칠 때는 두 파일을 함께 맞춰 주세요(구조·문구를 바꿨다면 `en/index.html`도 같은 내용으로 갱신).
 
 앱 목록·소개·링크는 `index.html`의 `.flag-card`(대표 앱)와 `.app-card`(전체 앱)에 정적으로 들어 있습니다.
 앱을 추가·수정할 때는 다음을 함께 맞춰 주세요.

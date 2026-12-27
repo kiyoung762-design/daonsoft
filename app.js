@@ -158,6 +158,7 @@
 
   /* ── App showcase filter ──────────────────────────────── */
   var cards = $all('.app-card');
+  var groups = $all('.app-group');
   var tabs = $all('.tab');
   var searchInput = $('#appSearch');
   var searchClear = $('#searchClear');
@@ -180,10 +181,20 @@
 
   function refreshFilter() {
     var visible = 0;
+    var shownByCat = {};
     cards.forEach(function (card) {
       var ok = matches(card);
       card.hidden = !ok;
-      if (ok) visible++;
+      if (ok) {
+        visible++;
+        var cat = card.getAttribute('data-cat');
+        shownByCat[cat] = (shownByCat[cat] || 0) + 1;
+      }
+    });
+    // Hide a whole category block when nothing inside it matches
+    groups.forEach(function (group) {
+      var key = group.getAttribute('data-group');
+      group.hidden = !shownByCat[key];
     });
     if (resultCount) resultCount.textContent = L[state.lang].count(visible);
     if (emptyState) emptyState.hidden = visible !== 0;

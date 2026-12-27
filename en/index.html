@@ -104,41 +104,58 @@
   <main id="main">
     <!-- ── HERO ─────────────────────────────────────────────── -->
     <section class="hero" aria-labelledby="heroTitle">
-      <div class="hero-bg" aria-hidden="true"></div>
-      <div class="hero-grid" aria-hidden="true"></div>
-      <div class="container hero-inner">
-        <p class="hero-eyebrow"><span class="hero-dot" aria-hidden="true"></span><span data-ko="다온소프트 공식 홈페이지" data-en="DAONSOFT · Official Website">DAONSOFT · Official Website</span></p>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-eyebrow"><span class="hero-dot" aria-hidden="true"></span><span data-ko="다온소프트 공식 홈페이지 · 소프트웨어 스튜디오" data-en="DAONSOFT · Official Website · Software Studio">DAONSOFT · Official Website · Software Studio</span></p>
 
-        <div class="hero-ci">
-          <img id="heroLogo" src="../assets/logo-en.png" alt="DAONSOFT" data-alt-ko="다온소프트 DAONSOFT" data-alt-en="DAONSOFT" data-src-ko="../assets/logo-combo.png" data-src-en="../assets/logo-en.png" width="1000" height="400" fetchpriority="high">
+          <div class="hero-ci">
+            <img id="heroLogo" src="../assets/logo-en.png" alt="DAONSOFT" data-alt-ko="다온소프트 DAONSOFT" data-alt-en="DAONSOFT" data-src-ko="../assets/logo-combo.png" data-src-en="../assets/logo-en.png" width="1000" height="400" fetchpriority="high">
+          </div>
+
+          <h1 class="hero-title" id="heroTitle">
+            <span data-ko="거창하진 않습니다." data-en="Nothing grandiose.">Nothing grandiose.</span>
+            <span class="accent" data-ko="하지만 필요한 건 다 있습니다." data-en="Just everything you need.">Just everything you need.</span>
+          </h1>
+
+          <p class="hero-sub" data-ko="서식·판례부터 현장 견적, 생활 편의, 힐링 사운드까지. 다온소프트는 매일 쓰는 앱 39개를 직접 만들고 운영하는 소프트웨어 스튜디오입니다." data-en="From official forms and court precedents to field quotes, everyday utilities and soothing sounds — DAONSOFT is a software studio that designs, builds and runs 39 apps people use every day.">From official forms and court precedents to field quotes, everyday utilities and soothing sounds — DAONSOFT is a software studio that designs, builds and runs 39 apps people use every day.</p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#apps"><span data-ko="앱 39개 둘러보기" data-en="Explore 39 apps">Explore 39 apps</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            <a class="btn btn-ghost" href="#contact" data-ko="문의하기" data-en="Contact us">Contact us</a>
+          </div>
+
+          <ul class="hero-meta" aria-label="DAONSOFT key facts" data-aria-ko="다온소프트 요약 정보" data-aria-en="DAONSOFT key facts">
+            <li><span class="meta-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span data-ko="Google Play 조직 계정" data-en="Google Play organization">Google Play organization</span></li>
+            <li><span class="meta-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span data-ko="사업자 428-17-02859" data-en="Business Reg. 428-17-02859">Business Reg. 428-17-02859</span></li>
+            <li><span class="meta-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>D-U-N-S 696454223</span></li>
+          </ul>
         </div>
 
-        <h1 class="hero-title" id="heroTitle">
-          <span data-ko="거창하진 않습니다." data-en="Nothing grandiose.">Nothing grandiose.</span>
-          <span class="accent" data-ko="하지만 필요한 건 다 있습니다." data-en="Just everything you need.">Just everything you need.</span>
-        </h1>
-
-        <p class="hero-sub" data-ko="서식·판례부터 현장 견적, 생활 편의, 힐링 사운드까지. 다온소프트는 매일 쓰는 앱 39개를 직접 만들고 운영하는 소프트웨어 스튜디오입니다." data-en="From official forms and court precedents to field quotes, everyday utilities and soothing sounds — DAONSOFT is a software studio that designs, builds and runs 39 apps people use every day.">From official forms and court precedents to field quotes, everyday utilities and soothing sounds — DAONSOFT is a software studio that designs, builds and runs 39 apps people use every day.</p>
-
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="#apps"><span data-ko="앱 39개 둘러보기" data-en="Explore 39 apps">Explore 39 apps</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-          <a class="btn btn-ghost" href="#contact" data-ko="문의하기" data-en="Contact us">Contact us</a>
-        </div>
-
-        <div class="stats" role="list">
-          <div class="stat" role="listitem">
-            <b>39</b>
-            <span data-ko="라이브 앱" data-en="Live apps">Live apps</span>
+        <aside class="hero-panel" role="group" aria-label="DAONSOFT at a glance" data-aria-ko="다온소프트 한눈에" data-aria-en="DAONSOFT at a glance">
+          <div class="panel-top">
+            <p class="panel-label" data-ko="한눈에 보기" data-en="At a glance">At a glance</p>
+            <span class="panel-status"><span class="panel-dot" aria-hidden="true"></span><span data-ko="서비스 운영 중" data-en="Live in service">Live in service</span></span>
           </div>
-          <div class="stat" role="listitem">
-            <b>16,117</b>
-            <span data-ko="공식 서식" data-en="Official forms">Official forms</span>
+          <div class="stat-grid" role="list">
+            <div class="stat" role="listitem">
+              <b>39</b>
+              <span data-ko="라이브 앱" data-en="Live apps">Live apps</span>
+            </div>
+            <div class="stat" role="listitem">
+              <b>18,556</b>
+              <span data-ko="공식 서식" data-en="Official forms">Official forms</span>
+            </div>
+            <div class="stat" role="listitem">
+              <b>124,862</b>
+              <span data-ko="판례·결정" data-en="Precedents &amp; decisions">Precedents &amp; decisions</span>
+            </div>
+            <div class="stat" role="listitem">
+              <b>51,585</b>
+              <span data-ko="고깃집 등록" data-en="BBQ listings">BBQ listings</span>
+            </div>
           </div>
-          <div class="stat" role="listitem">
-            <b>109,652</b>
-            <span data-ko="판례·결정" data-en="Precedents">Precedents</span>
-          </div>
-        </div>
+          <p class="panel-note" data-ko="실제 서비스 데이터 기준 · 2026년 12월" data-en="Based on live service data · December 2026">Based on live service data · December 2026</p>
+        </aside>
       </div>
     </section>
 
@@ -148,93 +165,158 @@
         <div class="section-head">
           <p class="eyebrow">FEATURED APPS</p>
           <h2 class="section-title" id="flagTitle" data-ko="대표 앱" data-en="Featured apps">Featured apps</h2>
-          <p class="section-desc" data-ko="일과 생활의 문제를 가장 단순한 방식으로 해결하는 다온소프트의 핵심 앱 6종입니다." data-en="Six flagship apps that solve everyday work and life problems in the simplest way.">Six flagship apps that solve everyday work and life problems in the simplest way.</p>
+          <p class="section-desc" data-ko="일과 생활의 문제를 가장 단순한 방식으로 해결하는 핵심 앱 6종입니다. 실제 운영 중인 데이터와 기능을 기준으로 정리했습니다." data-en="Six flagship apps that solve everyday work and life problems in the simplest way — described with the data and features they run on today.">Six flagship apps that solve everyday work and life problems in the simplest way — described with the data and features they run on today.</p>
         </div>
         <div class="flag-grid">
-      <a class="flag-card" href="https://kiyoung762-design.github.io/docuhub/" target="_blank" rel="noopener noreferrer">
-        <div class="flag-top">
+      <article class="flag-card" aria-labelledby="flag-docuhub">
+        <div class="flag-head">
           <img class="app-icon" src="../assets/apps/docuhub.png" alt="" width="56" height="56" loading="lazy">
-          <div class="flag-title">
-            <h3 data-ko="서식왕" data-en="Seosikwang">Seosikwang</h3>
-            <p class="flag-cat" data-ko="업무 · 문서" data-en="Work · Docs">Work · Docs</p>
+          <div class="flag-id">
+            <span class="flag-badge" data-ko="업무 · 문서" data-en="Work · Docs">Work · Docs</span>
+            <h3 class="flag-name" id="flag-docuhub" data-ko="서식왕" data-en="Seosikwang">Seosikwang</h3>
+            <p class="flag-tagline" data-ko="정부·은행 공식 서식을 원본 그대로" data-en="Official government and bank forms, straight from the source">Official government and bank forms, straight from the source</p>
           </div>
+          <span class="flag-index" aria-hidden="true">01</span>
         </div>
-        <p class="flag-desc" data-ko="정부·은행 공식 서식을 원본 그대로. 법령에 정해진 서식부터 자유 양식까지 16,117종을 한 곳에서 찾고 내려받습니다." data-en="16,117 official government, court and bank forms — original files, guides and instant-issue shortcuts in one place.">16,117 official government, court and bank forms — original files, guides and instant-issue shortcuts in one place.</p>
-        <div class="flag-foot">
-          <div class="flag-chips"><span class="chip" data-ko="16,117종" data-en="16,117 forms">16,117 forms</span><span class="chip" data-ko="공식 원본 링크" data-en="Official source links">Official source links</span></div>
-          <span class="flag-link"><span data-ko="앱 열기" data-en="Open app">Open app</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+        <ul class="flag-features">
+          <li data-ko="법령·정부·은행 공식 서식 18,556종을 원본 파일로" data-en="18,556 official statutory, government and bank forms — original files">18,556 official statutory, government and bank forms — original files</li>
+          <li data-ko="혼자하기 가이드와 작성 예시로 처음 써도 바로 작성" data-en="Step-by-step guides and real examples, even for first-time filers">Step-by-step guides and real examples, even for first-time filers</li>
+          <li data-ko="관공서·부서별 분류와 인터넷 즉시발급 바로가기" data-en="Sorted by agency and department, with instant-issue shortcuts">Sorted by agency and department, with instant-issue shortcuts</li>
+        </ul>
+        <div class="flag-metrics">
+          <span class="metric"><b>18,556</b><span data-ko="종 공식 서식" data-en="forms">forms</span></span>
+          <span class="metric"><span data-ko="공식 원본 링크" data-en="Official source links">Official source links</span></span>
+          <span class="metric"><span data-ko="혼자하기 가이드" data-en="Self-serve guides">Self-serve guides</span></span>
+          <span class="metric"><span data-ko="즉시발급" data-en="Instant issue">Instant issue</span></span>
         </div>
-      </a>
-      <a class="flag-card" href="https://kiyoung762-design.github.io/panrye/" target="_blank" rel="noopener noreferrer">
-        <div class="flag-top">
+        <div class="flag-actions">
+          <a class="btn-card btn-card--primary" href="https://kiyoung762-design.github.io/docuhub/" target="_blank" rel="noopener noreferrer" aria-label="Open Seosikwang" data-aria-ko="서식왕 앱 열기" data-aria-en="Open Seosikwang"><span data-ko="앱 열기" data-en="Open app">Open app</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="btn-card" href="https://kiyoung762-design.github.io/docuhub/privacy.html" target="_blank" rel="noopener noreferrer"><span data-ko="개인정보처리방침" data-en="Privacy policy">Privacy policy</span></a>
+        </div>
+      </article>
+      <article class="flag-card" aria-labelledby="flag-panrye">
+        <div class="flag-head">
           <img class="app-icon" src="../assets/apps/panrye.png" alt="" width="56" height="56" loading="lazy">
-          <div class="flag-title">
-            <h3 data-ko="세모판" data-en="Semopan">Semopan</h3>
-            <p class="flag-cat" data-ko="법률 · 판례" data-en="Law · Precedents">Law · Precedents</p>
+          <div class="flag-id">
+            <span class="flag-badge" data-ko="법률 · 판례" data-en="Law · Precedents">Law · Precedents</span>
+            <h3 class="flag-name" id="flag-panrye" data-ko="세모판" data-en="Semopan">Semopan</h3>
+            <p class="flag-tagline" data-ko="판례부터 행정심판까지, 3줄 요약과 만화로" data-en="From case law to administrative appeals — in three lines and comics">From case law to administrative appeals — in three lines and comics</p>
           </div>
+          <span class="flag-index" aria-hidden="true">02</span>
         </div>
-        <p class="flag-desc" data-ko="법원 판례부터 헌재 결정, 행정심판, 법령해석례, 분쟁조정까지 — 국가법령정보센터 공개 자료 109,652건을 쉽게 요약해 검색합니다." data-en="Search 109,652 precedents and decisions from courts, the Constitutional Court, administrative appeals, statutory interpretations and dispute mediation.">Search 109,652 precedents and decisions from courts, the Constitutional Court, administrative appeals, statutory interpretations and dispute mediation.</p>
-        <div class="flag-foot">
-          <div class="flag-chips"><span class="chip" data-ko="109,652건" data-en="109,652 cases">109,652 cases</span><span class="chip" data-ko="6개 기관·출처" data-en="6 official sources">6 official sources</span></div>
-          <span class="flag-link"><span data-ko="앱 열기" data-en="Open app">Open app</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+        <ul class="flag-features">
+          <li data-ko="법원·헌재·행정심판·조세심판·공정위까지 124,862건" data-en="124,862 decisions from courts, the Constitutional Court, administrative and tax appeals, the FTC and more">124,862 decisions from courts, the Constitutional Court, administrative and tax appeals, the FTC and more</li>
+          <li data-ko="3줄 요약과 만화 컷으로 어려운 판례를 한눈에" data-en="Three-line summaries and comic panels make dense rulings easy to grasp">Three-line summaries and comic panels make dense rulings easy to grasp</li>
+          <li data-ko="판례 검색, 다툼 말풍선, 변론 도우미" data-en="Precedent search, dispute bubbles and a debate assistant">Precedent search, dispute bubbles and a debate assistant</li>
+        </ul>
+        <div class="flag-metrics">
+          <span class="metric"><b>124,862</b><span data-ko="건 판례·결정" data-en="cases &amp; decisions">cases &amp; decisions</span></span>
+          <span class="metric"><b>10</b><span data-ko="개 공식 출처" data-en="official sources">official sources</span></span>
+          <span class="metric"><span data-ko="3줄 요약 · 만화" data-en="3-line summary · comics">3-line summary · comics</span></span>
         </div>
-      </a>
-      <a class="flag-card" href="https://kiyoung762-design.github.io/sound-on/" target="_blank" rel="noopener noreferrer">
-        <div class="flag-top">
+        <div class="flag-actions">
+          <a class="btn-card btn-card--primary" href="https://kiyoung762-design.github.io/panrye/" target="_blank" rel="noopener noreferrer" aria-label="Open Semopan" data-aria-ko="세모판 앱 열기" data-aria-en="Open Semopan"><span data-ko="앱 열기" data-en="Open app">Open app</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="btn-card" href="https://kiyoung762-design.github.io/panrye/privacy.html" target="_blank" rel="noopener noreferrer"><span data-ko="개인정보처리방침" data-en="Privacy policy">Privacy policy</span></a>
+        </div>
+      </article>
+      <article class="flag-card" aria-labelledby="flag-sound-on">
+        <div class="flag-head">
           <img class="app-icon" src="../assets/apps/sound-on.png" alt="" width="56" height="56" loading="lazy">
-          <div class="flag-title">
-            <h3 data-ko="사운드ON" data-en="Sound ON">Sound ON</h3>
-            <p class="flag-cat" data-ko="글로벌 · 사운드" data-en="Global · Sound">Global · Sound</p>
+          <div class="flag-id">
+            <span class="flag-badge" data-ko="글로벌 · 사운드" data-en="Global · Sound">Global · Sound</span>
+            <h3 class="flag-name" id="flag-sound-on" data-ko="사운드ON" data-en="Sound ON">Sound ON</h3>
+            <p class="flag-tagline" data-ko="수면과 집중을 위한 18가지 자연음 믹서" data-en="An 18-layer nature sound mixer for sleep and focus">An 18-layer nature sound mixer for sleep and focus</p>
           </div>
+          <span class="flag-index" aria-hidden="true">03</span>
         </div>
-        <p class="flag-desc" data-ko="빗소리·천둥·장작불·파도까지 18종 사운드를 16개 프리셋으로 섞어 듣는 수면·집중 사운드 믹서. 한국어·영어·일본어를 지원합니다." data-en="A sleep and focus sound mixer with 18 sound layers and 16 curated presets. Available in Korean, English and Japanese.">A sleep and focus sound mixer with 18 sound layers and 16 curated presets. Available in Korean, English and Japanese.</p>
-        <div class="flag-foot">
-          <div class="flag-chips"><span class="chip" data-ko="프리셋 16종" data-en="16 presets">16 presets</span><span class="chip" data-ko="사운드 18종" data-en="18 sounds">18 sounds</span><span class="chip" data-ko="KO · EN · JA" data-en="KO · EN · JA">KO · EN · JA</span></div>
-          <span class="flag-link"><span data-ko="앱 열기" data-en="Open app">Open app</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+        <ul class="flag-features">
+          <li data-ko="빗소리·천둥·장작불·파도까지 18종 사운드를 겹쳐 듣기" data-en="Layer 18 sounds — rain, thunder, campfire, waves and more">Layer 18 sounds — rain, thunder, campfire, waves and more</li>
+          <li data-ko="수면·집중을 위한 16종 프리셋과 수면 타이머" data-en="16 curated presets and a sleep timer for rest or deep focus">16 curated presets and a sleep timer for rest or deep focus</li>
+          <li data-ko="한국어·영어·일본어, 가입 없이 100% 무료" data-en="Korean, English and Japanese — 100% free, no sign-up">Korean, English and Japanese — 100% free, no sign-up</li>
+        </ul>
+        <div class="flag-metrics">
+          <span class="metric"><b>18</b><span data-ko="종 사운드" data-en="sounds">sounds</span></span>
+          <span class="metric"><b>16</b><span data-ko="종 프리셋" data-en="presets">presets</span></span>
+          <span class="metric"><span data-ko="KO · EN · JA" data-en="KO · EN · JA">KO · EN · JA</span></span>
         </div>
-      </a>
-      <a class="flag-card" href="https://kiyoung762-design.github.io/retroon/" target="_blank" rel="noopener noreferrer">
-        <div class="flag-top">
+        <div class="flag-actions">
+          <a class="btn-card btn-card--primary" href="https://kiyoung762-design.github.io/sound-on/" target="_blank" rel="noopener noreferrer" aria-label="Open Sound ON" data-aria-ko="사운드ON 앱 열기" data-aria-en="Open Sound ON"><span data-ko="앱 열기" data-en="Open app">Open app</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        </div>
+      </article>
+      <article class="flag-card" aria-labelledby="flag-retroon">
+        <div class="flag-head">
           <img class="app-icon" src="../assets/apps/retroon.png" alt="" width="56" height="56" loading="lazy">
-          <div class="flag-title">
-            <h3 data-ko="루미 (LUMI)" data-en="LUMI">LUMI</h3>
-            <p class="flag-cat" data-ko="글로벌 · 카메라" data-en="Global · Camera">Global · Camera</p>
+          <div class="flag-id">
+            <span class="flag-badge" data-ko="글로벌 · 카메라" data-en="Global · Camera">Global · Camera</span>
+            <h3 class="flag-name" id="flag-retroon" data-ko="루미 (LUMI)" data-en="LUMI">LUMI</h3>
+            <p class="flag-tagline" data-ko="미니멀 화이트 매거진 카메라" data-en="A minimal white editorial camera">A minimal white editorial camera</p>
           </div>
+          <span class="flag-index" aria-hidden="true">04</span>
         </div>
-        <p class="flag-desc" data-ko="미니멀 화이트 매거진 카메라. 60fps GPU 라이브 카메라, 비밀저장소, 온디바이스 AI 스튜디오 4종 체험에 필터 10종·날짜 스탬프·폴라로이드 프레임까지. 100% 무료입니다." data-en="Minimal white magazine camera — 60fps GPU live camera, hidden vault, on-device AI Studio with 4 modes, 10 film filters, date stamps and polaroid frames. 100% free.">Minimal white magazine camera — 60fps GPU live camera, hidden vault, on-device AI Studio with 4 modes, 10 film filters, date stamps and polaroid frames. 100% free.</p>
-        <div class="flag-foot">
-          <div class="flag-chips"><span class="chip" data-ko="100% 무료" data-en="100% free">100% free</span><span class="chip" data-ko="AI 스튜디오 4종" data-en="AI Studio ×4">AI Studio ×4</span><span class="chip" data-ko="KO · EN · JA" data-en="KO · EN · JA">KO · EN · JA</span></div>
-          <span class="flag-link"><span data-ko="앱 열기" data-en="Open app">Open app</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+        <ul class="flag-features">
+          <li data-ko="60fps GPU 라이브 카메라와 필름 필터 10종" data-en="60fps GPU live camera with 10 film filters">60fps GPU live camera with 10 film filters</li>
+          <li data-ko="비밀저장소, 날짜 스탬프·폴라로이드 프레임" data-en="Hidden vault, date stamps and polaroid frames">Hidden vault, date stamps and polaroid frames</li>
+          <li data-ko="온디바이스 AI 스튜디오 4종 체험 — 서버 전송 없음" data-en="4 on-device AI Studio modes — nothing sent to a server">4 on-device AI Studio modes — nothing sent to a server</li>
+        </ul>
+        <div class="flag-metrics">
+          <span class="metric"><span data-ko="100% 무료" data-en="100% free">100% free</span></span>
+          <span class="metric"><b>4</b><span data-ko="종 AI 스튜디오" data-en="AI Studio modes">AI Studio modes</span></span>
+          <span class="metric"><span data-ko="KO · EN · JA" data-en="KO · EN · JA">KO · EN · JA</span></span>
         </div>
-      </a>
-      <a class="flag-card" href="https://kiyoung762-design.github.io/toiletsos/" target="_blank" rel="noopener noreferrer">
-        <div class="flag-top">
+        <div class="flag-actions">
+          <a class="btn-card btn-card--primary" href="https://kiyoung762-design.github.io/retroon/" target="_blank" rel="noopener noreferrer" aria-label="Open LUMI" data-aria-ko="루미 (LUMI) 앱 열기" data-aria-en="Open LUMI"><span data-ko="앱 열기" data-en="Open app">Open app</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="btn-card" href="https://kiyoung762-design.github.io/retroon/privacy.html" target="_blank" rel="noopener noreferrer"><span data-ko="개인정보처리방침" data-en="Privacy policy">Privacy policy</span></a>
+        </div>
+      </article>
+      <article class="flag-card" aria-labelledby="flag-toiletsos">
+        <div class="flag-head">
           <img class="app-icon" src="../assets/apps/toiletsos.png" alt="" width="56" height="56" loading="lazy">
-          <div class="flag-title">
-            <h3 data-ko="급똥" data-en="Geupddong">Geupddong</h3>
-            <p class="flag-cat" data-ko="생활 · 위치" data-en="Life · Location">Life · Location</p>
+          <div class="flag-id">
+            <span class="flag-badge" data-ko="생활 · 위치" data-en="Life · Location">Life · Location</span>
+            <h3 class="flag-name" id="flag-toiletsos" data-ko="급똥" data-en="Geupddong">Geupddong</h3>
+            <p class="flag-tagline" data-ko="급할 때 가장 가까운 열린 화장실" data-en="The nearest open restroom, right when you need it">The nearest open restroom, right when you need it</p>
           </div>
+          <span class="flag-index" aria-hidden="true">05</span>
         </div>
-        <p class="flag-desc" data-ko="급할 때 가장 가까운 열린 화장실 34,249곳·약국 21,814곳·로또 판매점 4,641곳을 지도에서 바로 찾아 줍니다. 편의점·카페·다이소까지." data-en="Find the nearest open restroom (34,249), pharmacy (21,814), lottery shop (4,641), convenience store, café or Daiso on the map — right when you need it.">Find the nearest open restroom (34,249), pharmacy (21,814), lottery shop (4,641), convenience store, café or Daiso on the map — right when you need it.</p>
-        <div class="flag-foot">
-          <div class="flag-chips"><span class="chip" data-ko="화장실 34,249곳" data-en="34,249 restrooms">34,249 restrooms</span><span class="chip" data-ko="약국 21,814곳" data-en="21,814 pharmacies">21,814 pharmacies</span><span class="chip" data-ko="로또 4,641곳" data-en="4,641 lottery shops">4,641 lottery shops</span></div>
-          <span class="flag-link"><span data-ko="앱 열기" data-en="Open app">Open app</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+        <ul class="flag-features">
+          <li data-ko="화장실 34,249곳·약국 21,814곳·로또 4,641곳" data-en="34,249 restrooms, 21,814 pharmacies and 4,641 lottery shops">34,249 restrooms, 21,814 pharmacies and 4,641 lottery shops</li>
+          <li data-ko="지금 문 연 곳을 지도에서 바로 찾고 길 안내" data-en="See what is open now on the map and get directions">See what is open now on the map and get directions</li>
+          <li data-ko="편의점·카페·다이소까지 한 번에" data-en="Convenience stores, cafés and Daiso too">Convenience stores, cafés and Daiso too</li>
+        </ul>
+        <div class="flag-metrics">
+          <span class="metric"><b>34,249</b><span data-ko="곳 화장실" data-en="restrooms">restrooms</span></span>
+          <span class="metric"><b>21,814</b><span data-ko="곳 약국" data-en="pharmacies">pharmacies</span></span>
+          <span class="metric"><b>4,641</b><span data-ko="곳 로또" data-en="lottery shops">lottery shops</span></span>
         </div>
-      </a>
-      <a class="flag-card" href="https://kiyoung762-design.github.io/gyeonjeok/" target="_blank" rel="noopener noreferrer">
-        <div class="flag-top">
+        <div class="flag-actions">
+          <a class="btn-card btn-card--primary" href="https://kiyoung762-design.github.io/toiletsos/" target="_blank" rel="noopener noreferrer" aria-label="Open Geupddong" data-aria-ko="급똥 앱 열기" data-aria-en="Open Geupddong"><span data-ko="앱 열기" data-en="Open app">Open app</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="btn-card" href="https://kiyoung762-design.github.io/toiletsos/privacy.html" target="_blank" rel="noopener noreferrer"><span data-ko="개인정보처리방침" data-en="Privacy policy">Privacy policy</span></a>
+        </div>
+      </article>
+      <article class="flag-card" aria-labelledby="flag-gyeonjeok">
+        <div class="flag-head">
           <img class="app-icon" src="../assets/apps/gyeonjeok.png" alt="" width="56" height="56" loading="lazy">
-          <div class="flag-title">
-            <h3 data-ko="현장견적 PRO" data-en="Field Quote PRO">Field Quote PRO</h3>
-            <p class="flag-cat" data-ko="업무 · 현장" data-en="Work · Field">Work · Field</p>
+          <div class="flag-id">
+            <span class="flag-badge" data-ko="업무 · 현장" data-en="Work · Field">Work · Field</span>
+            <h3 class="flag-name" id="flag-gyeonjeok" data-ko="현장견적 PRO" data-en="Field Quote PRO">Field Quote PRO</h3>
+            <p class="flag-tagline" data-ko="현장에서 10초 만에 끝내는 견적서" data-en="Quotes finished on site in 10 seconds">Quotes finished on site in 10 seconds</p>
           </div>
+          <span class="flag-index" aria-hidden="true">06</span>
         </div>
-        <p class="flag-desc" data-ko="현장에서 품목·수량·단가를 눌러 10초 만에 견적서와 거래명세서를 만들고 PDF·이미지로 카톡에 바로 보냅니다." data-en="Tap in items, quantities and unit prices to build a quote or statement in 10 seconds, then send it as PDF or image via KakaoTalk.">Tap in items, quantities and unit prices to build a quote or statement in 10 seconds, then send it as PDF or image via KakaoTalk.</p>
-        <div class="flag-foot">
-          <div class="flag-chips"><span class="chip" data-ko="10초 견적" data-en="10-second quote">10-second quote</span><span class="chip" data-ko="PDF · 이미지 · 카톡" data-en="PDF · image · KakaoTalk">PDF · image · KakaoTalk</span></div>
-          <span class="flag-link"><span data-ko="앱 열기" data-en="Open app">Open app</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+        <ul class="flag-features">
+          <li data-ko="내 단가표로 품목·수량·단가를 골라 견적서·거래명세서 작성" data-en="Use your own price list to build a quote or statement item by item">Use your own price list to build a quote or statement item by item</li>
+          <li data-ko="A4 한 장 그대로 PDF·이미지로 저장하고 인쇄" data-en="Save or print exactly as an A4 page — PDF or image">Save or print exactly as an A4 page — PDF or image</li>
+          <li data-ko="카카오톡 공유로 현장에서 바로 전송" data-en="Share straight to KakaoTalk and send it from the field">Share straight to KakaoTalk and send it from the field</li>
+        </ul>
+        <div class="flag-metrics">
+          <span class="metric"><span data-ko="10초 견적" data-en="10-second quote">10-second quote</span></span>
+          <span class="metric"><span data-ko="PDF · 이미지" data-en="PDF · image">PDF · image</span></span>
+          <span class="metric"><span data-ko="카톡 공유" data-en="KakaoTalk share">KakaoTalk share</span></span>
         </div>
-      </a>
+        <div class="flag-actions">
+          <a class="btn-card btn-card--primary" href="https://kiyoung762-design.github.io/gyeonjeok/" target="_blank" rel="noopener noreferrer" aria-label="Open Field Quote PRO" data-aria-ko="현장견적 PRO 앱 열기" data-aria-en="Open Field Quote PRO"><span data-ko="앱 열기" data-en="Open app">Open app</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        </div>
+      </article>
         </div>
       </div>
     </section>
@@ -245,16 +327,17 @@
         <div class="section-head">
           <p class="eyebrow">ALL APPS</p>
           <h2 class="section-title" id="appsTitle" data-ko="전체 앱" data-en="All apps">All apps</h2>
-          <p class="section-desc" data-ko="39개의 라이브 앱을 분야별로 모았습니다. 카테고리를 고르거나 이름·키워드로 검색해 보세요." data-en="All 39 live apps, grouped by field. Pick a category or search by name and keyword.">All 39 live apps, grouped by field. Pick a category or search by name and keyword.</p>
+          <p class="section-desc" data-ko="39개의 라이브 앱을 5개 분야로 정리했습니다. 분야를 고르거나 이름·키워드로 검색해 보세요." data-en="All 39 live apps in five fields. Pick a field or search by name and keyword.">All 39 live apps in five fields. Pick a field or search by name and keyword.</p>
         </div>
 
         <div class="apps-controls">
           <div class="tabs" role="tablist" aria-label="App categories" data-aria-ko="앱 카테고리" data-aria-en="App categories">
-        <button class="tab is-active" type="button" role="tab" data-cat="all" aria-selected="true"><span data-ko="전체" data-en="All">All</span><span class="tab-count">39</span></button>
-        <button class="tab" type="button" role="tab" data-cat="work" aria-selected="false"><span data-ko="대표·업무" data-en="Work &amp; Core">Work &amp; Core</span><span class="tab-count">9</span></button>
-        <button class="tab" type="button" role="tab" data-cat="life" aria-selected="false"><span data-ko="생활·유틸" data-en="Life &amp; Utility">Life &amp; Utility</span><span class="tab-count">11</span></button>
-        <button class="tab" type="button" role="tab" data-cat="global" aria-selected="false"><span data-ko="글로벌" data-en="Global">Global</span><span class="tab-count">5</span></button>
-        <button class="tab" type="button" role="tab" data-cat="fun" aria-selected="false"><span data-ko="영상·재미" data-en="Video &amp; Fun">Video &amp; Fun</span><span class="tab-count">14</span></button>
+            <button class="tab is-active" type="button" role="tab" data-cat="all" aria-selected="true"><span data-ko="전체" data-en="All">All</span><span class="tab-count">39</span></button>
+            <button class="tab" type="button" role="tab" data-cat="work" aria-selected="false"><span data-ko="업무·현장" data-en="Work &amp; Field">Work &amp; Field</span><span class="tab-count">5</span></button>
+            <button class="tab" type="button" role="tab" data-cat="legal" aria-selected="false"><span data-ko="법률·교육" data-en="Law &amp; Learning">Law &amp; Learning</span><span class="tab-count">4</span></button>
+            <button class="tab" type="button" role="tab" data-cat="life" aria-selected="false"><span data-ko="생활·위치·건강" data-en="Life &amp; Health">Life &amp; Health</span><span class="tab-count">9</span></button>
+            <button class="tab" type="button" role="tab" data-cat="global" aria-selected="false"><span data-ko="글로벌·크리에이티브" data-en="Global &amp; Creative">Global &amp; Creative</span><span class="tab-count">7</span></button>
+            <button class="tab" type="button" role="tab" data-cat="video" aria-selected="false"><span data-ko="영상 컬렉션" data-en="Video Collections">Video Collections</span><span class="tab-count">14</span></button>
           </div>
           <div class="search">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -265,359 +348,713 @@
 
         <p class="result-count" id="resultCount" aria-live="polite">39 apps</p>
 
-        <div class="app-grid" id="appGrid">
-      <a class="app-card" href="https://kiyoung762-design.github.io/docuhub/" target="_blank" rel="noopener noreferrer" data-cat="work" data-search="docuhub 서식왕 seosikwang 업무 · 문서 work · docs 정부·은행 공식 서식 원본 16,117종 — 혼자하기 가이드, 작성 예시, 인터넷 즉시발급. 16,117 official government and bank forms with original links, guides and instant-issue shortcuts.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/docuhub.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="서식왕" data-en="Seosikwang">Seosikwang</span>
-          <span class="app-cat" data-ko="업무 · 문서" data-en="Work · Docs">Work · Docs</span>
-          <span class="app-desc" data-ko="정부·은행 공식 서식 원본 16,117종 — 혼자하기 가이드, 작성 예시, 인터넷 즉시발급." data-en="16,117 official government and bank forms with original links, guides and instant-issue shortcuts.">16,117 official government and bank forms with original links, guides and instant-issue shortcuts.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/panrye/" target="_blank" rel="noopener noreferrer" data-cat="work" data-search="panrye 세모판 semopan 법률 · 판례 law · precedents 법원·헌재·행정심판·법령해석례·분쟁조정 판례 109,652건 — 3줄 요약과 만화로 한눈에. 109,652 precedents from courts, the constitutional court, administrative appeals, statutory interpretations and dispute mediation.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/panrye.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="세모판" data-en="Semopan">Semopan</span>
-          <span class="app-cat" data-ko="법률 · 판례" data-en="Law · Precedents">Law · Precedents</span>
-          <span class="app-desc" data-ko="법원·헌재·행정심판·법령해석례·분쟁조정 판례 109,652건 — 3줄 요약과 만화로 한눈에." data-en="109,652 precedents from courts, the Constitutional Court, administrative appeals, statutory interpretations and dispute mediation.">109,652 precedents from courts, the Constitutional Court, administrative appeals, statutory interpretations and dispute mediation.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/gyeonjeok/" target="_blank" rel="noopener noreferrer" data-cat="work" data-search="gyeonjeok 현장견적 pro field quote pro 업무 · 현장 work · field 현장에서 10초 만에 견적서·거래명세서 작성 — pdf·이미지로 카톡 전송. build a quote or statement in 10 seconds and send it as pdf or image via kakaotalk.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/gyeonjeok.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="현장견적 PRO" data-en="Field Quote PRO">Field Quote PRO</span>
-          <span class="app-cat" data-ko="업무 · 현장" data-en="Work · Field">Work · Field</span>
-          <span class="app-desc" data-ko="현장에서 10초 만에 견적서·거래명세서 작성 — PDF·이미지로 카톡 전송." data-en="Build a quote or statement in 10 seconds and send it as PDF or image via KakaoTalk.">Build a quote or statement in 10 seconds and send it as PDF or image via KakaoTalk.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/jajaesos/" target="_blank" rel="noopener noreferrer" data-cat="work" data-search="jajaesos 자재sos jajae sos 업무 · 현장 work · field 현장 근처 철물·공구·자재상을 지도에서 바로 찾아 주는 자재 찾기 앱. find hardware, tool and building-material stores near your job site on the map.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/jajaesos.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="자재SOS" data-en="Jajae SOS">Jajae SOS</span>
-          <span class="app-cat" data-ko="업무 · 현장" data-en="Work · Field">Work · Field</span>
-          <span class="app-desc" data-ko="현장 근처 철물·공구·자재상을 지도에서 바로 찾아 주는 자재 찾기 앱." data-en="Find hardware, tool and building-material stores near your job site on the map.">Find hardware, tool and building-material stores near your job site on the map.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/attendance/" target="_blank" rel="noopener noreferrer" data-cat="work" data-search="attendance 출퇴근부 attendance 업무 · 인사 work · hr 매장·사무실 직원의 출퇴근·연차·시급과 급여를 자동으로 계산합니다. attendance, leave and payroll calculator for store and office employees.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/attendance.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="출퇴근부" data-en="Attendance">Attendance</span>
-          <span class="app-cat" data-ko="업무 · 인사" data-en="Work · HR">Work · HR</span>
-          <span class="app-desc" data-ko="매장·사무실 직원의 출퇴근·연차·시급과 급여를 자동으로 계산합니다." data-en="Attendance, leave and payroll calculator for store and office employees.">Attendance, leave and payroll calculator for store and office employees.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/airpass/" target="_blank" rel="noopener noreferrer" data-cat="work" data-search="airpass 에어패스 필터찾기 airpass filter finder 업무 · 설비 work · hvac 아파트 전열교환기 필터 규격 검색, 권장 교체주기, 공동구매 문의까지. search heat-recovery ventilator filter specs for your apartment, replacement cycles and group-purchase inquiries.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/airpass.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="에어패스 필터찾기" data-en="Airpass Filter Finder">Airpass Filter Finder</span>
-          <span class="app-cat" data-ko="업무 · 설비" data-en="Work · HVAC">Work · HVAC</span>
-          <span class="app-desc" data-ko="아파트 전열교환기 필터 규격 검색, 권장 교체주기, 공동구매 문의까지." data-en="Search heat-recovery ventilator filter specs for your apartment, replacement cycles and group-purchase inquiries.">Search heat-recovery ventilator filter specs for your apartment, replacement cycles and group-purchase inquiries.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/crime-types/" target="_blank" rel="noopener noreferrer" data-cat="work" data-search="crime-types 범죄의 유형 crime types 법률 · 교육 law · education 교통부터 살인까지 70개 유형 — &#x27;이게 범죄일까?&#x27; 퀴즈와 &#x27;내가 판사라면?&#x27; 3지선다. 70 crime types from traffic to homicide, with &#x27;is this a crime?&#x27; quizzes and a judge-for-a-day challenge.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/crime-types.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="범죄의 유형" data-en="Crime Types">Crime Types</span>
-          <span class="app-cat" data-ko="법률 · 교육" data-en="Law · Education">Law · Education</span>
-          <span class="app-desc" data-ko="교통부터 살인까지 70개 유형 — &#x27;이게 범죄일까?&#x27; 퀴즈와 &#x27;내가 판사라면?&#x27; 3지선다." data-en="70 crime types from traffic to homicide, with &#x27;Is this a crime?&#x27; quizzes and a judge-for-a-day challenge.">70 crime types from traffic to homicide, with &#x27;Is this a crime?&#x27; quizzes and a judge-for-a-day challenge.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/math-on/" target="_blank" rel="noopener noreferrer" data-cat="work" data-search="math-on 수돌 soodol 교육 · 수학 education · math 수포자들이여 돌아오라 — 중학 수학을 하루 10문제, 그림 풀이로. middle-school math, 10 picture-based questions a day with step-by-step svg solutions.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/math-on.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="수돌" data-en="Soodol">Soodol</span>
-          <span class="app-cat" data-ko="교육 · 수학" data-en="Education · Math">Education · Math</span>
-          <span class="app-desc" data-ko="수포자들이여 돌아오라 — 중학 수학을 하루 10문제, 그림 풀이로." data-en="Middle-school math, 10 picture-based questions a day with step-by-step SVG solutions.">Middle-school math, 10 picture-based questions a day with step-by-step SVG solutions.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/gwadol/" target="_blank" rel="noopener noreferrer" data-cat="work" data-search="gwadol 과돌 gwadol 교육 · 과학 education · science 과학 포기자여 돌아오라 — 중학 과학을 하루 10문제, 그림 풀이로. middle-school science, 10 picture-based questions a day with step-by-step svg solutions.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/gwadol.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="과돌" data-en="Gwadol">Gwadol</span>
-          <span class="app-cat" data-ko="교육 · 과학" data-en="Education · Science">Education · Science</span>
-          <span class="app-desc" data-ko="과학 포기자여 돌아오라 — 중학 과학을 하루 10문제, 그림 풀이로." data-en="Middle-school science, 10 picture-based questions a day with step-by-step SVG solutions.">Middle-school science, 10 picture-based questions a day with step-by-step SVG solutions.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/ongi-on/" target="_blank" rel="noopener noreferrer" data-cat="life" data-search="ongi-on 온기on ongi on 나눔 · 기부 giving · donation 현금 없는 이웃 물품·재능 나눔 카드, 공식 기부처 12곳, 기부금 세액공제 계산기. sharing cards for goods and talents, 12 verified donation channels and a donation tax-credit calculator.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/ongi-on.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="온기ON" data-en="Ongi ON">Ongi ON</span>
-          <span class="app-cat" data-ko="나눔 · 기부" data-en="Giving · Donation">Giving · Donation</span>
-          <span class="app-desc" data-ko="현금 없는 이웃 물품·재능 나눔 카드, 공식 기부처 12곳, 기부금 세액공제 계산기." data-en="Sharing cards for goods and talents, 12 verified donation channels and a donation tax-credit calculator.">Sharing cards for goods and talents, 12 verified donation channels and a donation tax-credit calculator.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/sign-on/" target="_blank" rel="noopener noreferrer" data-cat="life" data-search="sign-on 싸인on sign on 생활 · 디자인 life · design 베지어 곡선 6스타일, 5종 동시 쓰기, 따라 그리기까지 — 나만의 싸인 스튜디오. signature studio with 6 bezier styles, 5-way simultaneous preview and tracing practice.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/sign-on.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="싸인ON" data-en="Sign ON">Sign ON</span>
-          <span class="app-cat" data-ko="생활 · 디자인" data-en="Life · Design">Life · Design</span>
-          <span class="app-desc" data-ko="베지어 곡선 6스타일, 5종 동시 쓰기, 따라 그리기까지 — 나만의 싸인 스튜디오." data-en="Signature studio with 6 Bezier styles, 5-way simultaneous preview and tracing practice.">Signature studio with 6 Bezier styles, 5-way simultaneous preview and tracing practice.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/sos-qr/" target="_blank" rel="noopener noreferrer" data-cat="life" data-search="sos-qr 위급시 내위치 링크 sos location link 안전 · 위치 safety · location 내 위치 링크 원터치 전송, 층수 힌트, 큰 qr, 사진 합본, 119·112·보호자 연결. send your live location in one tap — big qr, floor hints, photo composite, 119/112 and guardian alerts.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/sos-qr.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="위급시 내위치 링크" data-en="SOS Location Link">SOS Location Link</span>
-          <span class="app-cat" data-ko="안전 · 위치" data-en="Safety · Location">Safety · Location</span>
-          <span class="app-desc" data-ko="내 위치 링크 원터치 전송, 층수 힌트, 큰 QR, 사진 합본, 119·112·보호자 연결." data-en="Send your live location in one tap — big QR, floor hints, photo composite, 119/112 and guardian alerts.">Send your live location in one tap — big QR, floor hints, photo composite, 119/112 and guardian alerts.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/fiton/" target="_blank" rel="noopener noreferrer" data-cat="life" data-search="fiton 핏on fit on 생활 · 스타일 life · style 키·몸무게로 찾는 내 체형 맞춤 실사 코디·헤어 추천, 비슷한 옷 바로 찾기. real-photo outfits, hairstyles and similar clothes matched to your height and weight.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/fiton.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="핏ON" data-en="Fit ON">Fit ON</span>
-          <span class="app-cat" data-ko="생활 · 스타일" data-en="Life · Style">Life · Style</span>
-          <span class="app-desc" data-ko="키·몸무게로 찾는 내 체형 맞춤 실사 코디·헤어 추천, 비슷한 옷 바로 찾기." data-en="Real-photo outfits, hairstyles and similar clothes matched to your height and weight.">Real-photo outfits, hairstyles and similar clothes matched to your height and weight.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/apt/" target="_blank" rel="noopener noreferrer" data-cat="life" data-search="apt 단지on danji on 생활 · 주거 life · living 공지·민원·주민신고·도면 지적·투표까지 — 입주민 인증과 소장님 대시보드. notices, complaints, resident reports, floor-plan pins and resident verification for apartments.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/apt.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="단지ON" data-en="Danji ON">Danji ON</span>
-          <span class="app-cat" data-ko="생활 · 주거" data-en="Life · Living">Life · Living</span>
-          <span class="app-desc" data-ko="공지·민원·주민신고·도면 지적·투표까지 — 입주민 인증과 소장님 대시보드." data-en="Notices, complaints, resident reports, floor-plan pins and resident verification for apartments.">Notices, complaints, resident reports, floor-plan pins and resident verification for apartments.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/toiletsos/" target="_blank" rel="noopener noreferrer" data-cat="life" data-search="toiletsos 급똥 geupddong 생활 · 위치 life · location 화장실 34,249곳·약국 21,814곳·로또 4,641곳 — 급할 때 가장 가까운 열린 화장실·편의점·약국·카페·다이소·로또 판매점 안내. 34,249 restrooms, 21,814 pharmacies and 4,641 lottery shops — find the nearest open place on the map.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/toiletsos.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="급똥" data-en="Geupddong">Geupddong</span>
-          <span class="app-cat" data-ko="생활 · 위치" data-en="Life · Location">Life · Location</span>
-          <span class="app-desc" data-ko="화장실 34,249곳·약국 21,814곳·로또 4,641곳 — 급할 때 가장 가까운 열린 화장실·편의점·약국·카페·다이소·로또 판매점 안내." data-en="34,249 restrooms, 21,814 pharmacies and 4,641 lottery shops — find the nearest open restroom, convenience store, café or Daiso on the map.">34,249 restrooms, 21,814 pharmacies and 4,641 lottery shops — find the nearest open restroom, convenience store, café or Daiso on the map.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/Eventmoa/" target="_blank" rel="noopener noreferrer" data-cat="life" data-search="eventmoa 산타박스 santa box 생활 · 경품 life · giveaways 오늘 응모할 수 있는 경품 이벤트 1,070건을 마감 임박순으로 모아 보여 줍니다. 1,070 prize giveaways you can enter today, sorted by closing soon.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/Eventmoa.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="산타박스" data-en="Santa Box">Santa Box</span>
-          <span class="app-cat" data-ko="생활 · 경품" data-en="Life · Giveaways">Life · Giveaways</span>
-          <span class="app-desc" data-ko="오늘 응모할 수 있는 경품 이벤트 1,070건을 마감 임박순으로 모아 보여 줍니다." data-en="1,070 prize giveaways you can enter today, gathered in one place and sorted by closing soon.">1,070 prize giveaways you can enter today, gathered in one place and sorted by closing soon.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/gogieopso/" target="_blank" rel="noopener noreferrer" data-cat="life" data-search="gogieopso 고기없소 gogieopso 생활 · 외식 life · dining 전국 고깃집 46,919곳을 지도에서 찾고 네이버 평점, 삼겹·맥주 가격, 영업 여부를 한눈에. find 46,919 korean bbq restaurants on the map with naver ratings, pork belly and beer prices, and open status.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/gogieopso.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="고기없소" data-en="Gogieopso">Gogieopso</span>
-          <span class="app-cat" data-ko="생활 · 외식" data-en="Life · Dining">Life · Dining</span>
-          <span class="app-desc" data-ko="전국 고깃집 46,919곳을 지도에서 찾고 네이버 평점, 삼겹·맥주 가격, 영업 여부를 한눈에." data-en="Find 46,919 Korean BBQ restaurants on the map with Naver ratings, pork belly and beer prices, and open status.">Find 46,919 Korean BBQ restaurants on the map with Naver ratings, pork belly and beer prices, and open status.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/phone-deco/" target="_blank" rel="noopener noreferrer" data-cat="life" data-search="phone-deco 폰데코 phone deco 생활 · 꾸미기 life · customize 오리지널 캐릭터로 폰 배경·시계·충전량을 꾸미는 폰 꾸미기 앱. customize your phone wallpaper, clock and battery with original characters.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/phone-deco.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="폰데코" data-en="Phone Deco">Phone Deco</span>
-          <span class="app-cat" data-ko="생활 · 꾸미기" data-en="Life · Customize">Life · Customize</span>
-          <span class="app-desc" data-ko="오리지널 캐릭터로 폰 배경·시계·충전량을 꾸미는 폰 꾸미기 앱." data-en="Customize your phone wallpaper, clock and battery with original characters.">Customize your phone wallpaper, clock and battery with original characters.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/running-log/" target="_blank" rel="noopener noreferrer" data-cat="life" data-search="running-log 오늘도 심장on heart on running 건강 · 러닝 health · running gps 경로, 0.01초 시계, 1km 음성 안내, 목적지 안내와 달리기 기록. running tracker with gps route, 0.01-second stopwatch, 1 km voice cues and destination guidance.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/running-log.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="오늘도 심장ON" data-en="Heart ON Running">Heart ON Running</span>
-          <span class="app-cat" data-ko="건강 · 러닝" data-en="Health · Running">Health · Running</span>
-          <span class="app-desc" data-ko="GPS 경로, 0.01초 시계, 1km 음성 안내, 목적지 안내와 달리기 기록." data-en="Running tracker with GPS route, 0.01-second stopwatch, 1 km voice cues and destination guidance.">Running tracker with GPS route, 0.01-second stopwatch, 1 km voice cues and destination guidance.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/fuel-on/" target="_blank" rel="noopener noreferrer" data-cat="life" data-search="fuel-on 차밥 chabap 주유소 lpg 전기차 급속 완속 충전소 생활 · 위치 life · location 내 주변 주유소·lpg·전기차 급속/완속 충전소를 한눈에 — 지금 문 연 곳과 단가를 색으로 구분해 바로 찾아갑니다. find nearby gas stations, lpg and ev fast/slow chargers — open status and prices at a glance.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/fuel-on.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="차밥" data-en="Chabap">Chabap</span>
-          <span class="app-cat" data-ko="생활 · 위치" data-en="Life · Location">Life · Location</span>
-          <span class="app-desc" data-ko="내 주변 주유소·LPG·전기차 급속/완속 충전소를 한눈에 — 지금 문 연 곳과 단가를 색으로 구분해 바로 찾아갑니다." data-en="Find nearby gas stations, LPG and EV fast/slow chargers — open status and prices at a glance.">Find nearby gas stations, LPG and EV fast/slow chargers — open status and prices at a glance.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/sound-on/" target="_blank" rel="noopener noreferrer" data-cat="global" data-search="sound-on 사운드on sound on 글로벌 · 사운드 global · sound 빗소리·천둥·장작불·파도 18종 사운드를 16개 프리셋으로 — 수면·집중 사운드 믹서 (ko/en/ja). sleep and focus sound mixer with 18 sound layers and 16 curated presets. ko/en/ja.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/sound-on.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="사운드ON" data-en="Sound ON">Sound ON</span>
-          <span class="app-cat" data-ko="글로벌 · 사운드" data-en="Global · Sound">Global · Sound</span>
-          <span class="app-desc" data-ko="빗소리·천둥·장작불·파도 18종 사운드를 16개 프리셋으로 — 수면·집중 사운드 믹서 (KO/EN/JA)." data-en="Sleep and focus sound mixer with 18 sound layers and 16 curated presets. KO/EN/JA.">Sleep and focus sound mixer with 18 sound layers and 16 curated presets. KO/EN/JA.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/retroon/" target="_blank" rel="noopener noreferrer" data-cat="global" data-search="retroon 루미 lumi lumi 글로벌 · 카메라 global · camera 미니멀 화이트 매거진 카메라 — 60fps gpu 라이브 카메라, 비밀저장소, 온디바이스 ai 스튜디오 4종 체험, 필터 10종·날짜 스탬프·폴라로이드 프레임 (ko/en/ja). minimal white magazine camera — 60fps gpu live camera, hidden vault, on-device ai studio with 4 modes, 10 film filters, date stamps and polaroid frames. ko/en/ja.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/retroon.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="루미 (LUMI)" data-en="LUMI">LUMI</span>
-          <span class="app-cat" data-ko="글로벌 · 카메라" data-en="Global · Camera">Global · Camera</span>
-          <span class="app-desc" data-ko="미니멀 화이트 매거진 카메라 — 60fps GPU 라이브 카메라, 비밀저장소, 온디바이스 AI 스튜디오 4종 체험, 필터 10종·날짜 스탬프·폴라로이드 프레임 (KO/EN/JA)." data-en="Minimal white magazine camera — 60fps GPU live camera, hidden vault, on-device AI Studio (4 modes), 10 film filters, date stamps and polaroid frames (KO/EN/JA).">Minimal white magazine camera — 60fps GPU live camera, hidden vault, on-device AI Studio (4 modes), 10 film filters, date stamps and polaroid frames (KO/EN/JA).</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/world-now/" target="_blank" rel="noopener noreferrer" data-cat="global" data-search="world-now 세상은 지금 world now 글로벌 · 지도 global · map 실시간 지진·산불·태풍·분쟁을 보여 주는 세계 지도 — usgs·nasa·dw. live global map of earthquakes, wildfires, typhoons and conflict zones — usgs, nasa and dw.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/world-now.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="세상은 지금" data-en="World Now">World Now</span>
-          <span class="app-cat" data-ko="글로벌 · 지도" data-en="Global · Map">Global · Map</span>
-          <span class="app-desc" data-ko="실시간 지진·산불·태풍·분쟁을 보여 주는 세계 지도 — USGS·NASA·DW." data-en="Live global map of earthquakes, wildfires, typhoons and conflict zones — USGS, NASA and DW.">Live global map of earthquakes, wildfires, typhoons and conflict zones — USGS, NASA and DW.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/saju-on/" target="_blank" rel="noopener noreferrer" data-cat="global" data-search="saju-on 운명 運命 unmyeong 사주 사주팔자 글로벌 · 사주 global · saju 4개국 사주팔자 — 60갑자 일주·11대 총운·2027 정미년 시네마틱·신당 한 줄 문답·인연 궁합 (ko/en/ja/hi). four-language saju — 60 pillars, 11 life fortunes, 2027 cinematic reading, one-line oracle q and a and compatibility. ko/en/ja/hi.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/saju-on.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="운명(運命)" data-en="Unmyeong">Unmyeong</span>
-          <span class="app-cat" data-ko="글로벌 · 사주" data-en="Global · Saju">Global · Saju</span>
-          <span class="app-desc" data-ko="4개국 사주팔자 — 60갑자 일주·11대 총운·2027 정미년 시네마틱·신당 한 줄 문답·인연 궁합 (KO/EN/JA/HI)." data-en="Four-language saju — 60 pillars, 11 life fortunes, 2027 cinematic reading, one-line oracle Q&amp;A and compatibility (KO/EN/JA/HI).">Four-language saju — 60 pillars, 11 life fortunes, 2027 cinematic reading, one-line oracle Q&amp;A and compatibility (KO/EN/JA/HI).</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/damsaeng/" target="_blank" rel="noopener noreferrer" data-cat="global" data-search="damsaeng 담생 來生 next life 환생 오행 글로벌 · 환생 global · reincarnation 4개국 오행 환생 테스트 — 전생의 기억·현생의 과제·다음 생 캐릭터, 사후세계 도감, 이번 생 등불 (ko/en/ja/hi). four-language five-element reincarnation test — past-life memory, this-life task, next-life character and afterlife atlas. ko/en/ja/hi.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/damsaeng.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="담생(來生)" data-en="Damsaeng">Damsaeng</span>
-          <span class="app-cat" data-ko="글로벌 · 환생" data-en="Global · Reincarnation">Global · Reincarnation</span>
-          <span class="app-desc" data-ko="4개국 오행 환생 테스트 — 전생의 기억·현생의 과제·다음 생 캐릭터, 사후세계 도감, 이번 생 등불 (KO/EN/JA/HI)." data-en="Four-language five-element reincarnation test — past-life memory, this-life task, next-life character and afterlife atlas (KO/EN/JA/HI).">Four-language five-element reincarnation test — past-life memory, this-life task, next-life character and afterlife atlas (KO/EN/JA/HI).</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/danceshorts/" target="_blank" rel="noopener noreferrer" data-cat="fun" data-search="danceshorts 사건파일 case file 범죄 · 미스터리 crime · mystery 광고 없이 보는 실화 범죄·미스터리 영상 225편. 225 real crime and mystery videos, one episode at a time — no ads.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/danceshorts.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="사건파일" data-en="Case File">Case File</span>
-          <span class="app-cat" data-ko="범죄 · 미스터리" data-en="Crime · Mystery">Crime · Mystery</span>
-          <span class="app-desc" data-ko="광고 없이 보는 실화 범죄·미스터리 영상 225편." data-en="225 real crime and mystery videos, one episode at a time — no ads.">225 real crime and mystery videos, one episode at a time — no ads.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/homerun-file/" target="_blank" rel="noopener noreferrer" data-cat="fun" data-search="homerun-file 홈런파일 home run file 스포츠 · 야구 sports · baseball kbo 하이라이트 109편. 109 kbo baseball highlights, one clip at a time.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/homerun-file.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="홈런파일" data-en="Home Run File">Home Run File</span>
-          <span class="app-cat" data-ko="스포츠 · 야구" data-en="Sports · Baseball">Sports · Baseball</span>
-          <span class="app-desc" data-ko="KBO 하이라이트 109편." data-en="109 KBO baseball highlights, one clip at a time.">109 KBO baseball highlights, one clip at a time.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/mukbang-file/" target="_blank" rel="noopener noreferrer" data-cat="fun" data-search="mukbang-file 먹방파일 mukbang file 먹방 · 요리 food · cooking 먹방·요리 영상 110편. 110 mukbang and cooking videos, one at a time.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/mukbang-file.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="먹방파일" data-en="Mukbang File">Mukbang File</span>
-          <span class="app-cat" data-ko="먹방 · 요리" data-en="Food · Cooking">Food · Cooking</span>
-          <span class="app-desc" data-ko="먹방·요리 영상 110편." data-en="110 mukbang and cooking videos, one at a time.">110 mukbang and cooking videos, one at a time.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/fun-file/" target="_blank" rel="noopener noreferrer" data-cat="fun" data-search="fun-file 꿀잼파일 fun file 예능 · 웃음 comedy · fun 예능·웃긴 영상 98편. 98 comedy and fun clips, one at a time.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/fun-file.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="꿀잼파일" data-en="Fun File">Fun File</span>
-          <span class="app-cat" data-ko="예능 · 웃음" data-en="Comedy · Fun">Comedy · Fun</span>
-          <span class="app-desc" data-ko="예능·웃긴 영상 98편." data-en="98 comedy and fun clips, one at a time.">98 comedy and fun clips, one at a time.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/travel-file/" target="_blank" rel="noopener noreferrer" data-cat="fun" data-search="travel-file 여행파일 travel file 여행 · 풍경 travel · scenery 국내·해외 여행·풍경 영상 108편. 108 domestic and overseas travel and scenery videos.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/travel-file.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="여행파일" data-en="Travel File">Travel File</span>
-          <span class="app-cat" data-ko="여행 · 풍경" data-en="Travel · Scenery">Travel · Scenery</span>
-          <span class="app-desc" data-ko="국내·해외 여행·풍경 영상 108편." data-en="108 domestic and overseas travel and scenery videos.">108 domestic and overseas travel and scenery videos.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/fishing-file/" target="_blank" rel="noopener noreferrer" data-cat="fun" data-search="fishing-file 낚시파일 fishing file 낚시 · 아웃도어 fishing · outdoor 낚시·캠핑·아웃도어 영상 109편. 109 fishing, camping and outdoor videos.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/fishing-file.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="낚시파일" data-en="Fishing File">Fishing File</span>
-          <span class="app-cat" data-ko="낚시 · 아웃도어" data-en="Fishing · Outdoor">Fishing · Outdoor</span>
-          <span class="app-desc" data-ko="낚시·캠핑·아웃도어 영상 109편." data-en="109 fishing, camping and outdoor videos.">109 fishing, camping and outdoor videos.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/love-file/" target="_blank" rel="noopener noreferrer" data-cat="fun" data-search="love-file 썰파일 story file 사연 · 썰 stories 사연·썰 영상 109편. 109 personal stories and confession videos, one at a time.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/love-file.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="썰파일" data-en="Story File">Story File</span>
-          <span class="app-cat" data-ko="사연 · 썰" data-en="Stories">Stories</span>
-          <span class="app-desc" data-ko="사연·썰 영상 109편." data-en="109 personal stories and confession videos, one at a time.">109 personal stories and confession videos, one at a time.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/chumssem/" target="_blank" rel="noopener noreferrer" data-cat="fun" data-search="chumssem 춤쌤 chumssem 댄스 · 안무 dance · choreo k-pop 안무·춤 강의 139편. 139 k-pop choreography and dance lessons, one at a time.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/chumssem.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="춤쌤" data-en="Chumssem">Chumssem</span>
-          <span class="app-cat" data-ko="댄스 · 안무" data-en="Dance · Choreo">Dance · Choreo</span>
-          <span class="app-desc" data-ko="K-POP 안무·춤 강의 139편." data-en="139 K-pop choreography and dance lessons, one at a time.">139 K-pop choreography and dance lessons, one at a time.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/movie-file/" target="_blank" rel="noopener noreferrer" data-cat="fun" data-search="movie-file 영화파일 movie file 영화 · 리뷰 movies · reviews 영화 리뷰·결말 요약 164편. 164 movie reviews and ending-explained videos, one at a time.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/movie-file.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="영화파일" data-en="Movie File">Movie File</span>
-          <span class="app-cat" data-ko="영화 · 리뷰" data-en="Movies · Reviews">Movies · Reviews</span>
-          <span class="app-desc" data-ko="영화 리뷰·결말 요약 164편." data-en="164 movie reviews and ending-explained videos, one at a time.">164 movie reviews and ending-explained videos, one at a time.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/bullyun-file/" target="_blank" rel="noopener noreferrer" data-cat="fun" data-search="bullyun-file 불륜썰 affair stories 썰 · 상담 stories · advice 사이다 썰, 변호사 상담, 드라마 요약, 현실 고민 76편. 76 affair and revenge stories, lawyer consultations, drama recaps and real-life dilemmas.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/bullyun-file.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="불륜썰" data-en="Affair Stories">Affair Stories</span>
-          <span class="app-cat" data-ko="썰 · 상담" data-en="Stories · Advice">Stories · Advice</span>
-          <span class="app-desc" data-ko="사이다 썰, 변호사 상담, 드라마 요약, 현실 고민 76편." data-en="76 affair and revenge stories, lawyer consultations, drama recaps and real-life dilemmas.">76 affair and revenge stories, lawyer consultations, drama recaps and real-life dilemmas.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/detective-file/" target="_blank" rel="noopener noreferrer" data-cat="fun" data-search="detective-file 명탐정파일 detective file 미스터리 · 추리 mystery · detective 미제사건 추적, 추리 반전, 프로파일링 미스터리 76편. 76 cold-case tracking, twist-filled mysteries and profiling stories.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/detective-file.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="명탐정파일" data-en="Detective File">Detective File</span>
-          <span class="app-cat" data-ko="미스터리 · 추리" data-en="Mystery · Detective">Mystery · Detective</span>
-          <span class="app-desc" data-ko="미제사건 추적, 추리 반전, 프로파일링 미스터리 76편." data-en="76 cold-case tracking, twist-filled mysteries and profiling stories.">76 cold-case tracking, twist-filled mysteries and profiling stories.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/short-toon/" target="_blank" rel="noopener noreferrer" data-cat="fun" data-search="short-toon 단편만화파일 short toon 만화 · 애니 comics · animation 단편 애니·만화 76편 — 감동·일상·판타지·괴담. 76 short animation and comics — heartwarming, slice-of-life, fantasy and ghost stories.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/short-toon.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="단편만화파일" data-en="Short Toon">Short Toon</span>
-          <span class="app-cat" data-ko="만화 · 애니" data-en="Comics · Animation">Comics · Animation</span>
-          <span class="app-desc" data-ko="단편 애니·만화 76편 — 감동·일상·판타지·괴담." data-en="76 short animation and comics — heartwarming, slice-of-life, fantasy and ghost stories.">76 short animation and comics — heartwarming, slice-of-life, fantasy and ghost stories.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/cider-file/" target="_blank" rel="noopener noreferrer" data-cat="fun" data-search="cider-file 사이다썰 cider stories 사이다 · 복수 revenge · drama 갑질·진상·시댁 사이다, 인생 역전·복수 참교육 76편. 76 satisfying revenge stories about bullies, in-laws and life comebacks.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/cider-file.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="사이다썰" data-en="Cider Stories">Cider Stories</span>
-          <span class="app-cat" data-ko="사이다 · 복수" data-en="Revenge · Drama">Revenge · Drama</span>
-          <span class="app-desc" data-ko="갑질·진상·시댁 사이다, 인생 역전·복수 참교육 76편." data-en="76 satisfying revenge stories about bullies, in-laws and life comebacks.">76 satisfying revenge stories about bullies, in-laws and life comebacks.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
-      <a class="app-card" href="https://kiyoung762-design.github.io/adult-counsel/" target="_blank" rel="noopener noreferrer" data-cat="fun" data-search="adult-counsel 어른의 상담실 adult counsel 성건강 · 심리 adult · psychology 전문의 성건강·중년 활력·부부 소통·연애 심리 76편. 76 specialist advice on adult health, midlife energy, couples&#x27; communication and relationship psychology.">
-        <img class="app-icon app-icon--sm" src="../assets/apps/adult-counsel.png" alt="" width="44" height="44" loading="lazy">
-        <span class="app-body">
-          <span class="app-name" data-ko="어른의 상담실" data-en="Adult Counsel">Adult Counsel</span>
-          <span class="app-cat" data-ko="성건강 · 심리" data-en="Adult · Psychology">Adult · Psychology</span>
-          <span class="app-desc" data-ko="전문의 성건강·중년 활력·부부 소통·연애 심리 76편." data-en="76 specialist advice on adult health, midlife energy, couples&#x27; communication and relationship psychology.">76 specialist advice on adult health, midlife energy, couples&#x27; communication and relationship psychology.</span>
-        </span>
-        <span class="app-arrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
-      </a>
+        <section class="app-group" data-group="work" aria-labelledby="group-work">
+          <div class="group-head">
+            <div class="group-title-row">
+              <span class="group-index" aria-hidden="true">01</span>
+              <h3 class="group-title" id="group-work" data-ko="업무·현장" data-en="Work &amp; Field">Work &amp; Field</h3>
+              <span class="group-count" data-ko="5개 앱" data-en="5 apps">5 apps</span>
+            </div>
+            <p class="group-desc" data-ko="현장과 사무실의 반복 업무를 줄여 주는 도구" data-en="Tools that cut repetitive work in the field and the office.">Tools that cut repetitive work in the field and the office.</p>
+          </div>
+          <div class="app-grid">
+      <article class="app-card" data-cat="work" data-search="docuhub 서식왕 seosikwang 업무 · 문서 work · docs 정부·은행 공식 서식 원본 18,556종 — 혼자하기 가이드, 작성 예시, 인터넷 즉시발급. 18,556 official government and bank forms with original links, guides and instant-issue shortcuts. 18,556종 18,556 forms">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/docuhub.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="서식왕" data-en="Seosikwang">Seosikwang</h4>
+            <span class="app-badge" data-ko="업무 · 문서" data-en="Work · Docs">Work · Docs</span>
+          </div>
         </div>
+        <p class="app-desc" data-ko="정부·은행 공식 서식 원본 18,556종 — 혼자하기 가이드, 작성 예시, 인터넷 즉시발급." data-en="18,556 official government and bank forms with original links, guides and instant-issue shortcuts.">18,556 official government and bank forms with original links, guides and instant-issue shortcuts.</p>
+        <div class="app-foot">
+        <span class="app-metric" data-ko="18,556종" data-en="18,556 forms">18,556 forms</span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/docuhub/" target="_blank" rel="noopener noreferrer" aria-label="Open Seosikwang" data-aria-ko="서식왕 앱 열기" data-aria-en="Open Seosikwang"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="app-privacy" href="https://kiyoung762-design.github.io/docuhub/privacy.html" target="_blank" rel="noopener noreferrer" data-ko="개인정보" data-en="Privacy">Privacy</a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card" data-cat="work" data-search="gyeonjeok 현장견적 pro field quote pro 업무 · 현장 work · field 현장에서 10초 만에 견적서·거래명세서 작성 — pdf·이미지로 카톡 전송. build a quote or statement in 10 seconds and send it as pdf or image via kakaotalk. 10초 견적 10-sec quote">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/gyeonjeok.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="현장견적 PRO" data-en="Field Quote PRO">Field Quote PRO</h4>
+            <span class="app-badge" data-ko="업무 · 현장" data-en="Work · Field">Work · Field</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="현장에서 10초 만에 견적서·거래명세서 작성 — PDF·이미지로 카톡 전송." data-en="Build a quote or statement in 10 seconds and send it as PDF or image via KakaoTalk.">Build a quote or statement in 10 seconds and send it as PDF or image via KakaoTalk.</p>
+        <div class="app-foot">
+        <span class="app-metric" data-ko="10초 견적" data-en="10-sec quote">10-sec quote</span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/gyeonjeok/" target="_blank" rel="noopener noreferrer" aria-label="Open Field Quote PRO" data-aria-ko="현장견적 PRO 앱 열기" data-aria-en="Open Field Quote PRO"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card" data-cat="work" data-search="jajaesos 자재sos jajae sos 업무 · 현장 work · field 현장 근처 철물·공구·자재상을 지도에서 바로 찾아 주는 자재 찾기 앱. find hardware, tool and building-material stores near your job site on the map.">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/jajaesos.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="자재SOS" data-en="Jajae SOS">Jajae SOS</h4>
+            <span class="app-badge" data-ko="업무 · 현장" data-en="Work · Field">Work · Field</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="현장 근처 철물·공구·자재상을 지도에서 바로 찾아 주는 자재 찾기 앱." data-en="Find hardware, tool and building-material stores near your job site on the map.">Find hardware, tool and building-material stores near your job site on the map.</p>
+        <div class="app-foot">
+        <span class="app-metric app-metric--none" aria-hidden="true"></span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/jajaesos/" target="_blank" rel="noopener noreferrer" aria-label="Open Jajae SOS" data-aria-ko="자재SOS 앱 열기" data-aria-en="Open Jajae SOS"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card" data-cat="work" data-search="attendance 출퇴근부 attendance 업무 · 인사 work · hr 매장·사무실 직원의 출퇴근·연차·시급과 급여를 자동으로 계산합니다. attendance, leave and payroll calculator for store and office employees.">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/attendance.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="출퇴근부" data-en="Attendance">Attendance</h4>
+            <span class="app-badge" data-ko="업무 · 인사" data-en="Work · HR">Work · HR</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="매장·사무실 직원의 출퇴근·연차·시급과 급여를 자동으로 계산합니다." data-en="Attendance, leave and payroll calculator for store and office employees.">Attendance, leave and payroll calculator for store and office employees.</p>
+        <div class="app-foot">
+        <span class="app-metric app-metric--none" aria-hidden="true"></span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/attendance/" target="_blank" rel="noopener noreferrer" aria-label="Open Attendance" data-aria-ko="출퇴근부 앱 열기" data-aria-en="Open Attendance"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card" data-cat="work" data-search="airpass 에어패스 필터찾기 airpass filter finder 업무 · 설비 work · hvac 아파트 전열교환기 필터 규격 검색, 권장 교체주기, 공동구매 문의까지. search heat-recovery ventilator filter specs for your apartment, replacement cycles and group-purchase inquiries.">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/airpass.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="에어패스 필터찾기" data-en="Airpass Filter Finder">Airpass Filter Finder</h4>
+            <span class="app-badge" data-ko="업무 · 설비" data-en="Work · HVAC">Work · HVAC</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="아파트 전열교환기 필터 규격 검색, 권장 교체주기, 공동구매 문의까지." data-en="Search heat-recovery ventilator filter specs for your apartment, replacement cycles and group-purchase inquiries.">Search heat-recovery ventilator filter specs for your apartment, replacement cycles and group-purchase inquiries.</p>
+        <div class="app-foot">
+        <span class="app-metric app-metric--none" aria-hidden="true"></span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/airpass/" target="_blank" rel="noopener noreferrer" aria-label="Open Airpass Filter Finder" data-aria-ko="에어패스 필터찾기 앱 열기" data-aria-en="Open Airpass Filter Finder"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          </span>
+        </div>
+      </article>
+          </div>
+        </section>
+        <section class="app-group" data-group="legal" aria-labelledby="group-legal">
+          <div class="group-head">
+            <div class="group-title-row">
+              <span class="group-index" aria-hidden="true">02</span>
+              <h3 class="group-title" id="group-legal" data-ko="법률·교육" data-en="Law &amp; Learning">Law &amp; Learning</h3>
+              <span class="group-count" data-ko="4개 앱" data-en="4 apps">4 apps</span>
+            </div>
+            <p class="group-desc" data-ko="판례·법령부터 중학 수학·과학까지, 이해하기 쉽게" data-en="From case law to middle-school math and science, made easy to grasp.">From case law to middle-school math and science, made easy to grasp.</p>
+          </div>
+          <div class="app-grid">
+      <article class="app-card" data-cat="legal" data-search="panrye 세모판 semopan 법률 · 판례 law · precedents 법원·헌재·행정심판·법령해석례·분쟁조정 판례 124,862건 — 3줄 요약과 만화로 한눈에. 124,862 precedents from courts, the constitutional court, administrative appeals, statutory interpretations and dispute mediation. 124,862건 124,862 cases">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/panrye.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="세모판" data-en="Semopan">Semopan</h4>
+            <span class="app-badge" data-ko="법률 · 판례" data-en="Law · Precedents">Law · Precedents</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="법원·헌재·행정심판·법령해석례·분쟁조정 판례 124,862건 — 3줄 요약과 만화로 한눈에." data-en="124,862 precedents from courts, the Constitutional Court, administrative appeals, statutory interpretations and dispute mediation.">124,862 precedents from courts, the Constitutional Court, administrative appeals, statutory interpretations and dispute mediation.</p>
+        <div class="app-foot">
+        <span class="app-metric" data-ko="124,862건" data-en="124,862 cases">124,862 cases</span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/panrye/" target="_blank" rel="noopener noreferrer" aria-label="Open Semopan" data-aria-ko="세모판 앱 열기" data-aria-en="Open Semopan"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="app-privacy" href="https://kiyoung762-design.github.io/panrye/privacy.html" target="_blank" rel="noopener noreferrer" data-ko="개인정보" data-en="Privacy">Privacy</a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card" data-cat="legal" data-search="crime-types 범죄의 유형 crime types 법률 · 교육 law · education 교통부터 살인까지 70개 유형 — &#x27;이게 범죄일까?&#x27; 퀴즈와 &#x27;내가 판사라면?&#x27; 3지선다. 70 crime types from traffic to homicide, with &#x27;is this a crime?&#x27; quizzes and a judge-for-a-day challenge. 70개 유형 70 crime types">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/crime-types.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="범죄의 유형" data-en="Crime Types">Crime Types</h4>
+            <span class="app-badge" data-ko="법률 · 교육" data-en="Law · Education">Law · Education</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="교통부터 살인까지 70개 유형 — &#x27;이게 범죄일까?&#x27; 퀴즈와 &#x27;내가 판사라면?&#x27; 3지선다." data-en="70 crime types from traffic to homicide, with &#x27;Is this a crime?&#x27; quizzes and a judge-for-a-day challenge.">70 crime types from traffic to homicide, with &#x27;Is this a crime?&#x27; quizzes and a judge-for-a-day challenge.</p>
+        <div class="app-foot">
+        <span class="app-metric" data-ko="70개 유형" data-en="70 crime types">70 crime types</span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/crime-types/" target="_blank" rel="noopener noreferrer" aria-label="Open Crime Types" data-aria-ko="범죄의 유형 앱 열기" data-aria-en="Open Crime Types"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card" data-cat="legal" data-search="math-on 수돌 soodol 교육 · 수학 education · math 수포자들이여 돌아오라 — 중학 수학을 하루 10문제, 그림 풀이로. middle-school math, 10 picture-based questions a day with step-by-step svg solutions. 하루 10문제 10 questions a day">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/math-on.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="수돌" data-en="Soodol">Soodol</h4>
+            <span class="app-badge" data-ko="교육 · 수학" data-en="Education · Math">Education · Math</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="수포자들이여 돌아오라 — 중학 수학을 하루 10문제, 그림 풀이로." data-en="Middle-school math, 10 picture-based questions a day with step-by-step SVG solutions.">Middle-school math, 10 picture-based questions a day with step-by-step SVG solutions.</p>
+        <div class="app-foot">
+        <span class="app-metric" data-ko="하루 10문제" data-en="10 questions a day">10 questions a day</span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/math-on/" target="_blank" rel="noopener noreferrer" aria-label="Open Soodol" data-aria-ko="수돌 앱 열기" data-aria-en="Open Soodol"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card" data-cat="legal" data-search="gwadol 과돌 gwadol 교육 · 과학 education · science 과학 포기자여 돌아오라 — 중학 과학을 하루 10문제, 그림 풀이로. middle-school science, 10 picture-based questions a day with step-by-step svg solutions. 하루 10문제 10 questions a day">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/gwadol.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="과돌" data-en="Gwadol">Gwadol</h4>
+            <span class="app-badge" data-ko="교육 · 과학" data-en="Education · Science">Education · Science</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="과학 포기자여 돌아오라 — 중학 과학을 하루 10문제, 그림 풀이로." data-en="Middle-school science, 10 picture-based questions a day with step-by-step SVG solutions.">Middle-school science, 10 picture-based questions a day with step-by-step SVG solutions.</p>
+        <div class="app-foot">
+        <span class="app-metric" data-ko="하루 10문제" data-en="10 questions a day">10 questions a day</span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/gwadol/" target="_blank" rel="noopener noreferrer" aria-label="Open Gwadol" data-aria-ko="과돌 앱 열기" data-aria-en="Open Gwadol"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          </span>
+        </div>
+      </article>
+          </div>
+        </section>
+        <section class="app-group" data-group="life" aria-labelledby="group-life">
+          <div class="group-head">
+            <div class="group-title-row">
+              <span class="group-index" aria-hidden="true">03</span>
+              <h3 class="group-title" id="group-life" data-ko="생활·위치·건강" data-en="Life, Places &amp; Health">Life, Places &amp; Health</h3>
+              <span class="group-count" data-ko="9개 앱" data-en="9 apps">9 apps</span>
+            </div>
+            <p class="group-desc" data-ko="급할 때, 찾을 때, 챙길 때 — 매일의 생활 문제를 해결" data-en="Everyday problems solved — where to go, what to eat, how to stay well.">Everyday problems solved — where to go, what to eat, how to stay well.</p>
+          </div>
+          <div class="app-grid">
+      <article class="app-card" data-cat="life" data-search="toiletsos 급똥 geupddong 생활 · 위치 life · location 화장실 34,249곳·약국 21,814곳·로또 4,641곳 — 급할 때 가장 가까운 열린 화장실·편의점·약국·카페·다이소·로또 판매점 안내. 34,249 restrooms, 21,814 pharmacies and 4,641 lottery shops — find the nearest open restroom, convenience store, café or daiso on the map. 34,249곳 34,249 restrooms">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/toiletsos.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="급똥" data-en="Geupddong">Geupddong</h4>
+            <span class="app-badge" data-ko="생활 · 위치" data-en="Life · Location">Life · Location</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="화장실 34,249곳·약국 21,814곳·로또 4,641곳 — 급할 때 가장 가까운 열린 화장실·편의점·약국·카페·다이소·로또 판매점 안내." data-en="34,249 restrooms, 21,814 pharmacies and 4,641 lottery shops — find the nearest open restroom, convenience store, café or Daiso on the map.">34,249 restrooms, 21,814 pharmacies and 4,641 lottery shops — find the nearest open restroom, convenience store, café or Daiso on the map.</p>
+        <div class="app-foot">
+        <span class="app-metric" data-ko="34,249곳" data-en="34,249 restrooms">34,249 restrooms</span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/toiletsos/" target="_blank" rel="noopener noreferrer" aria-label="Open Geupddong" data-aria-ko="급똥 앱 열기" data-aria-en="Open Geupddong"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="app-privacy" href="https://kiyoung762-design.github.io/toiletsos/privacy.html" target="_blank" rel="noopener noreferrer" data-ko="개인정보" data-en="Privacy">Privacy</a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card" data-cat="life" data-search="gogieopso 고기없소 gogieopso 생활 · 외식 life · dining 전국 고깃집 51,585곳을 지도에서 찾고 네이버 평점, 삼겹·맥주 가격, 영업 여부를 한눈에. find 51,585 korean bbq restaurants on the map with naver ratings, pork belly and beer prices, and open status. 51,585곳 51,585 listings">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/gogieopso.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="고기없소" data-en="Gogieopso">Gogieopso</h4>
+            <span class="app-badge" data-ko="생활 · 외식" data-en="Life · Dining">Life · Dining</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="전국 고깃집 51,585곳을 지도에서 찾고 네이버 평점, 삼겹·맥주 가격, 영업 여부를 한눈에." data-en="Find 51,585 Korean BBQ restaurants on the map with Naver ratings, pork belly and beer prices, and open status.">Find 51,585 Korean BBQ restaurants on the map with Naver ratings, pork belly and beer prices, and open status.</p>
+        <div class="app-foot">
+        <span class="app-metric" data-ko="51,585곳" data-en="51,585 listings">51,585 listings</span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/gogieopso/" target="_blank" rel="noopener noreferrer" aria-label="Open Gogieopso" data-aria-ko="고기없소 앱 열기" data-aria-en="Open Gogieopso"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="app-privacy" href="https://kiyoung762-design.github.io/gogieopso/privacy.html" target="_blank" rel="noopener noreferrer" data-ko="개인정보" data-en="Privacy">Privacy</a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card" data-cat="life" data-search="fuel-on 차밥 chabap 생활 · 위치 life · location 내 주변 주유소·lpg·전기차 급속/완속 충전소를 한눈에 — 지금 문 연 곳과 단가를 색으로 구분해 바로 찾아갑니다. find nearby gas stations, lpg and ev fast/slow chargers — open status and prices at a glance.">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/fuel-on.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="차밥" data-en="Chabap">Chabap</h4>
+            <span class="app-badge" data-ko="생활 · 위치" data-en="Life · Location">Life · Location</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="내 주변 주유소·LPG·전기차 급속/완속 충전소를 한눈에 — 지금 문 연 곳과 단가를 색으로 구분해 바로 찾아갑니다." data-en="Find nearby gas stations, LPG and EV fast/slow chargers — open status and prices at a glance.">Find nearby gas stations, LPG and EV fast/slow chargers — open status and prices at a glance.</p>
+        <div class="app-foot">
+        <span class="app-metric app-metric--none" aria-hidden="true"></span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/fuel-on/" target="_blank" rel="noopener noreferrer" aria-label="Open Chabap" data-aria-ko="차밥 앱 열기" data-aria-en="Open Chabap"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="app-privacy" href="https://kiyoung762-design.github.io/fuel-on/privacy.html" target="_blank" rel="noopener noreferrer" data-ko="개인정보" data-en="Privacy">Privacy</a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card" data-cat="life" data-search="sos-qr 위급시 내위치 링크 sos location link 안전 · 위치 safety · location 내 위치 링크 원터치 전송, 층수 힌트, 큰 qr, 사진 합본, 119·112·보호자 연결. send your live location in one tap — big qr, floor hints, photo composite, 119/112 and guardian alerts.">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/sos-qr.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="위급시 내위치 링크" data-en="SOS Location Link">SOS Location Link</h4>
+            <span class="app-badge" data-ko="안전 · 위치" data-en="Safety · Location">Safety · Location</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="내 위치 링크 원터치 전송, 층수 힌트, 큰 QR, 사진 합본, 119·112·보호자 연결." data-en="Send your live location in one tap — big QR, floor hints, photo composite, 119/112 and guardian alerts.">Send your live location in one tap — big QR, floor hints, photo composite, 119/112 and guardian alerts.</p>
+        <div class="app-foot">
+        <span class="app-metric app-metric--none" aria-hidden="true"></span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/sos-qr/" target="_blank" rel="noopener noreferrer" aria-label="Open SOS Location Link" data-aria-ko="위급시 내위치 링크 앱 열기" data-aria-en="Open SOS Location Link"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card" data-cat="life" data-search="apt 단지on danji on 생활 · 주거 life · living 공지·민원·주민신고·도면 지적·투표까지 — 입주민 인증과 소장님 대시보드. notices, complaints, resident reports, floor-plan pins and resident verification for apartments.">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/apt.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="단지ON" data-en="Danji ON">Danji ON</h4>
+            <span class="app-badge" data-ko="생활 · 주거" data-en="Life · Living">Life · Living</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="공지·민원·주민신고·도면 지적·투표까지 — 입주민 인증과 소장님 대시보드." data-en="Notices, complaints, resident reports, floor-plan pins and resident verification for apartments.">Notices, complaints, resident reports, floor-plan pins and resident verification for apartments.</p>
+        <div class="app-foot">
+        <span class="app-metric app-metric--none" aria-hidden="true"></span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/apt/" target="_blank" rel="noopener noreferrer" aria-label="Open Danji ON" data-aria-ko="단지ON 앱 열기" data-aria-en="Open Danji ON"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card" data-cat="life" data-search="eventmoa 산타박스 santa box 생활 · 경품 life · giveaways 오늘 응모할 수 있는 경품 이벤트 1,369건을 마감 임박순으로 모아 보여 줍니다. 1,369 prize giveaways you can enter today, gathered in one place and sorted by closing soon. 1,369건 1,369 events">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/Eventmoa.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="산타박스" data-en="Santa Box">Santa Box</h4>
+            <span class="app-badge" data-ko="생활 · 경품" data-en="Life · Giveaways">Life · Giveaways</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="오늘 응모할 수 있는 경품 이벤트 1,369건을 마감 임박순으로 모아 보여 줍니다." data-en="1,369 prize giveaways you can enter today, gathered in one place and sorted by closing soon.">1,369 prize giveaways you can enter today, gathered in one place and sorted by closing soon.</p>
+        <div class="app-foot">
+        <span class="app-metric" data-ko="1,369건" data-en="1,369 events">1,369 events</span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/Eventmoa/" target="_blank" rel="noopener noreferrer" aria-label="Open Santa Box" data-aria-ko="산타박스 앱 열기" data-aria-en="Open Santa Box"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="app-privacy" href="https://kiyoung762-design.github.io/Eventmoa/privacy.html" target="_blank" rel="noopener noreferrer" data-ko="개인정보" data-en="Privacy">Privacy</a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card" data-cat="life" data-search="running-log 오늘도 심장on heart on running 건강 · 러닝 health · running gps 경로, 0.01초 시계, 1km 음성 안내, 목적지 안내와 달리기 기록. running tracker with gps route, 0.01-second stopwatch, 1 km voice cues and destination guidance. 0.01초 시계 0.01-sec timer">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/running-log.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="오늘도 심장ON" data-en="Heart ON Running">Heart ON Running</h4>
+            <span class="app-badge" data-ko="건강 · 러닝" data-en="Health · Running">Health · Running</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="GPS 경로, 0.01초 시계, 1km 음성 안내, 목적지 안내와 달리기 기록." data-en="Running tracker with GPS route, 0.01-second stopwatch, 1 km voice cues and destination guidance.">Running tracker with GPS route, 0.01-second stopwatch, 1 km voice cues and destination guidance.</p>
+        <div class="app-foot">
+        <span class="app-metric" data-ko="0.01초 시계" data-en="0.01-sec timer">0.01-sec timer</span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/running-log/" target="_blank" rel="noopener noreferrer" aria-label="Open Heart ON Running" data-aria-ko="오늘도 심장ON 앱 열기" data-aria-en="Open Heart ON Running"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card" data-cat="life" data-search="fiton 핏on fit on 생활 · 스타일 life · style 키·몸무게로 찾는 내 체형 맞춤 실사 코디·헤어 추천, 비슷한 옷 바로 찾기. real-photo outfits, hairstyles and similar clothes matched to your height and weight.">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/fiton.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="핏ON" data-en="Fit ON">Fit ON</h4>
+            <span class="app-badge" data-ko="생활 · 스타일" data-en="Life · Style">Life · Style</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="키·몸무게로 찾는 내 체형 맞춤 실사 코디·헤어 추천, 비슷한 옷 바로 찾기." data-en="Real-photo outfits, hairstyles and similar clothes matched to your height and weight.">Real-photo outfits, hairstyles and similar clothes matched to your height and weight.</p>
+        <div class="app-foot">
+        <span class="app-metric app-metric--none" aria-hidden="true"></span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/fiton/" target="_blank" rel="noopener noreferrer" aria-label="Open Fit ON" data-aria-ko="핏ON 앱 열기" data-aria-en="Open Fit ON"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card" data-cat="life" data-search="ongi-on 온기on ongi on 나눔 · 기부 giving · donation 현금 없는 이웃 물품·재능 나눔 카드, 공식 기부처 12곳, 기부금 세액공제 계산기. sharing cards for goods and talents, 12 verified donation channels and a donation tax-credit calculator. 기부처 12곳 12 donation channels">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/ongi-on.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="온기ON" data-en="Ongi ON">Ongi ON</h4>
+            <span class="app-badge" data-ko="나눔 · 기부" data-en="Giving · Donation">Giving · Donation</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="현금 없는 이웃 물품·재능 나눔 카드, 공식 기부처 12곳, 기부금 세액공제 계산기." data-en="Sharing cards for goods and talents, 12 verified donation channels and a donation tax-credit calculator.">Sharing cards for goods and talents, 12 verified donation channels and a donation tax-credit calculator.</p>
+        <div class="app-foot">
+        <span class="app-metric" data-ko="기부처 12곳" data-en="12 donation channels">12 donation channels</span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/ongi-on/" target="_blank" rel="noopener noreferrer" aria-label="Open Ongi ON" data-aria-ko="온기ON 앱 열기" data-aria-en="Open Ongi ON"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          </span>
+        </div>
+      </article>
+          </div>
+        </section>
+        <section class="app-group" data-group="global" aria-labelledby="group-global">
+          <div class="group-head">
+            <div class="group-title-row">
+              <span class="group-index" aria-hidden="true">04</span>
+              <h3 class="group-title" id="group-global" data-ko="글로벌·크리에이티브" data-en="Global &amp; Creative">Global &amp; Creative</h3>
+              <span class="group-count" data-ko="7개 앱" data-en="7 apps">7 apps</span>
+            </div>
+            <p class="group-desc" data-ko="한국어를 넘어 4개국어로, 만들고 꾸미는 앱" data-en="Four-language apps and creative tools for making and styling.">Four-language apps and creative tools for making and styling.</p>
+          </div>
+          <div class="app-grid">
+      <article class="app-card" data-cat="global" data-search="sound-on 사운드on sound on 글로벌 · 사운드 global · sound 빗소리·천둥·장작불·파도 18종 사운드를 16개 프리셋으로 — 수면·집중 사운드 믹서 (ko/en/ja). sleep and focus sound mixer with 18 sound layers and 16 curated presets. ko/en/ja. 사운드 18종 18 sounds">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/sound-on.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="사운드ON" data-en="Sound ON">Sound ON</h4>
+            <span class="app-badge" data-ko="글로벌 · 사운드" data-en="Global · Sound">Global · Sound</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="빗소리·천둥·장작불·파도 18종 사운드를 16개 프리셋으로 — 수면·집중 사운드 믹서 (KO/EN/JA)." data-en="Sleep and focus sound mixer with 18 sound layers and 16 curated presets. KO/EN/JA.">Sleep and focus sound mixer with 18 sound layers and 16 curated presets. KO/EN/JA.</p>
+        <div class="app-foot">
+        <span class="app-metric" data-ko="사운드 18종" data-en="18 sounds">18 sounds</span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/sound-on/" target="_blank" rel="noopener noreferrer" aria-label="Open Sound ON" data-aria-ko="사운드ON 앱 열기" data-aria-en="Open Sound ON"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card" data-cat="global" data-search="retroon 루미 (lumi) lumi 글로벌 · 카메라 global · camera 미니멀 화이트 매거진 카메라 — 60fps gpu 라이브 카메라, 비밀저장소, 온디바이스 ai 스튜디오 4종 체험, 필터 10종·날짜 스탬프·폴라로이드 프레임 (ko/en/ja). minimal white magazine camera — 60fps gpu live camera, hidden vault, on-device ai studio (4 modes), 10 film filters, date stamps and polaroid frames (ko/en/ja). ai 스튜디오 4종 ai studio ×4">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/retroon.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="루미 (LUMI)" data-en="LUMI">LUMI</h4>
+            <span class="app-badge" data-ko="글로벌 · 카메라" data-en="Global · Camera">Global · Camera</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="미니멀 화이트 매거진 카메라 — 60fps GPU 라이브 카메라, 비밀저장소, 온디바이스 AI 스튜디오 4종 체험, 필터 10종·날짜 스탬프·폴라로이드 프레임 (KO/EN/JA)." data-en="Minimal white magazine camera — 60fps GPU live camera, hidden vault, on-device AI Studio (4 modes), 10 film filters, date stamps and polaroid frames (KO/EN/JA).">Minimal white magazine camera — 60fps GPU live camera, hidden vault, on-device AI Studio (4 modes), 10 film filters, date stamps and polaroid frames (KO/EN/JA).</p>
+        <div class="app-foot">
+        <span class="app-metric" data-ko="AI 스튜디오 4종" data-en="AI Studio ×4">AI Studio ×4</span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/retroon/" target="_blank" rel="noopener noreferrer" aria-label="Open LUMI" data-aria-ko="루미 (LUMI) 앱 열기" data-aria-en="Open LUMI"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="app-privacy" href="https://kiyoung762-design.github.io/retroon/privacy.html" target="_blank" rel="noopener noreferrer" data-ko="개인정보" data-en="Privacy">Privacy</a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card" data-cat="global" data-search="world-now 세상은 지금 world now 글로벌 · 지도 global · map 실시간 지진·산불·태풍·분쟁을 보여 주는 세계 지도 — usgs·nasa·dw. live global map of earthquakes, wildfires, typhoons and conflict zones — usgs, nasa and dw.">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/world-now.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="세상은 지금" data-en="World Now">World Now</h4>
+            <span class="app-badge" data-ko="글로벌 · 지도" data-en="Global · Map">Global · Map</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="실시간 지진·산불·태풍·분쟁을 보여 주는 세계 지도 — USGS·NASA·DW." data-en="Live global map of earthquakes, wildfires, typhoons and conflict zones — USGS, NASA and DW.">Live global map of earthquakes, wildfires, typhoons and conflict zones — USGS, NASA and DW.</p>
+        <div class="app-foot">
+        <span class="app-metric app-metric--none" aria-hidden="true"></span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/world-now/" target="_blank" rel="noopener noreferrer" aria-label="Open World Now" data-aria-ko="세상은 지금 앱 열기" data-aria-en="Open World Now"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card" data-cat="global" data-search="saju-on 운명(運命) unmyeong 글로벌 · 사주 global · saju 4개국 사주팔자 — 60갑자 일주·11대 총운·2027 정미년 시네마틱·신당 한 줄 문답·인연 궁합 (ko/en/ja/hi). four-language saju — 60 pillars, 11 life fortunes, 2027 cinematic reading, one-line oracle q&amp;a and compatibility (ko/en/ja/hi). 4개국어 4 languages">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/saju-on.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="운명(運命)" data-en="Unmyeong">Unmyeong</h4>
+            <span class="app-badge" data-ko="글로벌 · 사주" data-en="Global · Saju">Global · Saju</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="4개국 사주팔자 — 60갑자 일주·11대 총운·2027 정미년 시네마틱·신당 한 줄 문답·인연 궁합 (KO/EN/JA/HI)." data-en="Four-language saju — 60 pillars, 11 life fortunes, 2027 cinematic reading, one-line oracle Q&amp;A and compatibility (KO/EN/JA/HI).">Four-language saju — 60 pillars, 11 life fortunes, 2027 cinematic reading, one-line oracle Q&amp;A and compatibility (KO/EN/JA/HI).</p>
+        <div class="app-foot">
+        <span class="app-metric" data-ko="4개국어" data-en="4 languages">4 languages</span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/saju-on/" target="_blank" rel="noopener noreferrer" aria-label="Open Unmyeong" data-aria-ko="운명(運命) 앱 열기" data-aria-en="Open Unmyeong"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="app-privacy" href="https://kiyoung762-design.github.io/saju-on/privacy.html" target="_blank" rel="noopener noreferrer" data-ko="개인정보" data-en="Privacy">Privacy</a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card" data-cat="global" data-search="damsaeng 담생(來生) damsaeng 글로벌 · 환생 global · reincarnation 4개국 오행 환생 테스트 — 전생의 기억·현생의 과제·다음 생 캐릭터, 사후세계 도감, 이번 생 등불 (ko/en/ja/hi). four-language five-element reincarnation test — past-life memory, this-life task, next-life character and afterlife atlas (ko/en/ja/hi). 4개국어 4 languages">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/damsaeng.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="담생(來生)" data-en="Damsaeng">Damsaeng</h4>
+            <span class="app-badge" data-ko="글로벌 · 환생" data-en="Global · Reincarnation">Global · Reincarnation</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="4개국 오행 환생 테스트 — 전생의 기억·현생의 과제·다음 생 캐릭터, 사후세계 도감, 이번 생 등불 (KO/EN/JA/HI)." data-en="Four-language five-element reincarnation test — past-life memory, this-life task, next-life character and afterlife atlas (KO/EN/JA/HI).">Four-language five-element reincarnation test — past-life memory, this-life task, next-life character and afterlife atlas (KO/EN/JA/HI).</p>
+        <div class="app-foot">
+        <span class="app-metric" data-ko="4개국어" data-en="4 languages">4 languages</span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/damsaeng/" target="_blank" rel="noopener noreferrer" aria-label="Open Damsaeng" data-aria-ko="담생(來生) 앱 열기" data-aria-en="Open Damsaeng"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="app-privacy" href="https://kiyoung762-design.github.io/damsaeng/privacy.html" target="_blank" rel="noopener noreferrer" data-ko="개인정보" data-en="Privacy">Privacy</a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card" data-cat="global" data-search="sign-on 싸인on sign on 생활 · 디자인 life · design 베지어 곡선 6스타일, 5종 동시 쓰기, 따라 그리기까지 — 나만의 싸인 스튜디오. signature studio with 6 bezier styles, 5-way simultaneous preview and tracing practice. 5종 동시 쓰기 5-way preview">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/sign-on.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="싸인ON" data-en="Sign ON">Sign ON</h4>
+            <span class="app-badge" data-ko="생활 · 디자인" data-en="Life · Design">Life · Design</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="베지어 곡선 6스타일, 5종 동시 쓰기, 따라 그리기까지 — 나만의 싸인 스튜디오." data-en="Signature studio with 6 Bezier styles, 5-way simultaneous preview and tracing practice.">Signature studio with 6 Bezier styles, 5-way simultaneous preview and tracing practice.</p>
+        <div class="app-foot">
+        <span class="app-metric" data-ko="5종 동시 쓰기" data-en="5-way preview">5-way preview</span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/sign-on/" target="_blank" rel="noopener noreferrer" aria-label="Open Sign ON" data-aria-ko="싸인ON 앱 열기" data-aria-en="Open Sign ON"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card" data-cat="global" data-search="phone-deco 폰데코 phone deco 생활 · 꾸미기 life · customize 오리지널 캐릭터로 폰 배경·시계·충전량을 꾸미는 폰 꾸미기 앱. customize your phone wallpaper, clock and battery with original characters.">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/phone-deco.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="폰데코" data-en="Phone Deco">Phone Deco</h4>
+            <span class="app-badge" data-ko="생활 · 꾸미기" data-en="Life · Customize">Life · Customize</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="오리지널 캐릭터로 폰 배경·시계·충전량을 꾸미는 폰 꾸미기 앱." data-en="Customize your phone wallpaper, clock and battery with original characters.">Customize your phone wallpaper, clock and battery with original characters.</p>
+        <div class="app-foot">
+        <span class="app-metric app-metric--none" aria-hidden="true"></span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/phone-deco/" target="_blank" rel="noopener noreferrer" aria-label="Open Phone Deco" data-aria-ko="폰데코 앱 열기" data-aria-en="Open Phone Deco"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          </span>
+        </div>
+      </article>
+          </div>
+        </section>
+        <section class="app-group" data-group="video" aria-labelledby="group-video">
+          <div class="group-head">
+            <div class="group-title-row">
+              <span class="group-index" aria-hidden="true">05</span>
+              <h3 class="group-title" id="group-video" data-ko="영상 컬렉션" data-en="Video Collections">Video Collections</h3>
+              <span class="group-count" data-ko="14개 앱 · 1,797편" data-en="14 apps · 1,797 videos">14 apps · 1,797 videos</span>
+            </div>
+            <p class="group-desc" data-ko="주제별로 골라 보는 14개 영상 채널, 한 편씩 이어 보기" data-en="14 themed video channels, one episode at a time.">14 themed video channels, one episode at a time.</p>
+          </div>
+          <div class="app-grid app-grid--videos">
+      <article class="app-card app-card--video" data-cat="video" data-search="danceshorts 사건파일 case file 범죄 · 미스터리 crime · mystery 광고 없이 보는 실화 범죄·미스터리 영상. real crime and mystery videos, one episode at a time — no ads. 285편 285 videos">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/danceshorts.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="사건파일" data-en="Case File">Case File</h4>
+            <span class="app-badge" data-ko="범죄 · 미스터리" data-en="Crime · Mystery">Crime · Mystery</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="광고 없이 보는 실화 범죄·미스터리 영상." data-en="Real crime and mystery videos, one episode at a time — no ads.">Real crime and mystery videos, one episode at a time — no ads.</p>
+        <div class="app-foot">
+        <span class="episode"><b>285</b><span data-ko="편" data-en="videos">videos</span></span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/danceshorts/" target="_blank" rel="noopener noreferrer" aria-label="Open Case File" data-aria-ko="사건파일 앱 열기" data-aria-en="Open Case File"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="app-privacy" href="https://kiyoung762-design.github.io/danceshorts/privacy.html" target="_blank" rel="noopener noreferrer" data-ko="개인정보" data-en="Privacy">Privacy</a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card app-card--video" data-cat="video" data-search="movie-file 영화파일 movie file 영화 · 리뷰 movies · reviews 영화 리뷰·결말 요약. movie reviews and ending-explained videos, one at a time. 186편 186 videos">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/movie-file.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="영화파일" data-en="Movie File">Movie File</h4>
+            <span class="app-badge" data-ko="영화 · 리뷰" data-en="Movies · Reviews">Movies · Reviews</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="영화 리뷰·결말 요약." data-en="Movie reviews and ending-explained videos, one at a time.">Movie reviews and ending-explained videos, one at a time.</p>
+        <div class="app-foot">
+        <span class="episode"><b>186</b><span data-ko="편" data-en="videos">videos</span></span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/movie-file/" target="_blank" rel="noopener noreferrer" aria-label="Open Movie File" data-aria-ko="영화파일 앱 열기" data-aria-en="Open Movie File"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="app-privacy" href="https://kiyoung762-design.github.io/movie-file/privacy.html" target="_blank" rel="noopener noreferrer" data-ko="개인정보" data-en="Privacy">Privacy</a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card app-card--video" data-cat="video" data-search="chumssem 춤쌤 chumssem 댄스 · 안무 dance · choreo k-pop 안무·춤 강의. k-pop choreography and dance lessons, one at a time. 163편 163 videos">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/chumssem.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="춤쌤" data-en="Chumssem">Chumssem</h4>
+            <span class="app-badge" data-ko="댄스 · 안무" data-en="Dance · Choreo">Dance · Choreo</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="K-POP 안무·춤 강의." data-en="K-pop choreography and dance lessons, one at a time.">K-pop choreography and dance lessons, one at a time.</p>
+        <div class="app-foot">
+        <span class="episode"><b>163</b><span data-ko="편" data-en="videos">videos</span></span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/chumssem/" target="_blank" rel="noopener noreferrer" aria-label="Open Chumssem" data-aria-ko="춤쌤 앱 열기" data-aria-en="Open Chumssem"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="app-privacy" href="https://kiyoung762-design.github.io/chumssem/privacy.html" target="_blank" rel="noopener noreferrer" data-ko="개인정보" data-en="Privacy">Privacy</a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card app-card--video" data-cat="video" data-search="mukbang-file 먹방파일 mukbang file 먹방 · 요리 food · cooking 먹방·요리 영상. mukbang and cooking videos, one at a time. 140편 140 videos">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/mukbang-file.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="먹방파일" data-en="Mukbang File">Mukbang File</h4>
+            <span class="app-badge" data-ko="먹방 · 요리" data-en="Food · Cooking">Food · Cooking</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="먹방·요리 영상." data-en="Mukbang and cooking videos, one at a time.">Mukbang and cooking videos, one at a time.</p>
+        <div class="app-foot">
+        <span class="episode"><b>140</b><span data-ko="편" data-en="videos">videos</span></span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/mukbang-file/" target="_blank" rel="noopener noreferrer" aria-label="Open Mukbang File" data-aria-ko="먹방파일 앱 열기" data-aria-en="Open Mukbang File"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="app-privacy" href="https://kiyoung762-design.github.io/mukbang-file/privacy.html" target="_blank" rel="noopener noreferrer" data-ko="개인정보" data-en="Privacy">Privacy</a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card app-card--video" data-cat="video" data-search="homerun-file 홈런파일 home run file 스포츠 · 야구 sports · baseball kbo 야구 하이라이트. kbo baseball highlights, one clip at a time. 139편 139 videos">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/homerun-file.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="홈런파일" data-en="Home Run File">Home Run File</h4>
+            <span class="app-badge" data-ko="스포츠 · 야구" data-en="Sports · Baseball">Sports · Baseball</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="KBO 야구 하이라이트." data-en="KBO baseball highlights, one clip at a time.">KBO baseball highlights, one clip at a time.</p>
+        <div class="app-foot">
+        <span class="episode"><b>139</b><span data-ko="편" data-en="videos">videos</span></span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/homerun-file/" target="_blank" rel="noopener noreferrer" aria-label="Open Home Run File" data-aria-ko="홈런파일 앱 열기" data-aria-en="Open Home Run File"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="app-privacy" href="https://kiyoung762-design.github.io/homerun-file/privacy.html" target="_blank" rel="noopener noreferrer" data-ko="개인정보" data-en="Privacy">Privacy</a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card app-card--video" data-cat="video" data-search="fishing-file 낚시파일 fishing file 낚시 · 아웃도어 fishing · outdoor 낚시·캠핑·아웃도어 영상. fishing, camping and outdoor videos. 129편 129 videos">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/fishing-file.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="낚시파일" data-en="Fishing File">Fishing File</h4>
+            <span class="app-badge" data-ko="낚시 · 아웃도어" data-en="Fishing · Outdoor">Fishing · Outdoor</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="낚시·캠핑·아웃도어 영상." data-en="Fishing, camping and outdoor videos.">Fishing, camping and outdoor videos.</p>
+        <div class="app-foot">
+        <span class="episode"><b>129</b><span data-ko="편" data-en="videos">videos</span></span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/fishing-file/" target="_blank" rel="noopener noreferrer" aria-label="Open Fishing File" data-aria-ko="낚시파일 앱 열기" data-aria-en="Open Fishing File"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="app-privacy" href="https://kiyoung762-design.github.io/fishing-file/privacy.html" target="_blank" rel="noopener noreferrer" data-ko="개인정보" data-en="Privacy">Privacy</a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card app-card--video" data-cat="video" data-search="love-file 썰파일 story file 사연 · 썰 stories 사연·썰 영상. personal stories and confession videos, one at a time. 129편 129 videos">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/love-file.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="썰파일" data-en="Story File">Story File</h4>
+            <span class="app-badge" data-ko="사연 · 썰" data-en="Stories">Stories</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="사연·썰 영상." data-en="Personal stories and confession videos, one at a time.">Personal stories and confession videos, one at a time.</p>
+        <div class="app-foot">
+        <span class="episode"><b>129</b><span data-ko="편" data-en="videos">videos</span></span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/love-file/" target="_blank" rel="noopener noreferrer" aria-label="Open Story File" data-aria-ko="썰파일 앱 열기" data-aria-en="Open Story File"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="app-privacy" href="https://kiyoung762-design.github.io/love-file/privacy.html" target="_blank" rel="noopener noreferrer" data-ko="개인정보" data-en="Privacy">Privacy</a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card app-card--video" data-cat="video" data-search="travel-file 여행파일 travel file 여행 · 풍경 travel · scenery 국내·해외 여행·풍경 영상. domestic and overseas travel and scenery videos. 128편 128 videos">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/travel-file.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="여행파일" data-en="Travel File">Travel File</h4>
+            <span class="app-badge" data-ko="여행 · 풍경" data-en="Travel · Scenery">Travel · Scenery</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="국내·해외 여행·풍경 영상." data-en="Domestic and overseas travel and scenery videos.">Domestic and overseas travel and scenery videos.</p>
+        <div class="app-foot">
+        <span class="episode"><b>128</b><span data-ko="편" data-en="videos">videos</span></span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/travel-file/" target="_blank" rel="noopener noreferrer" aria-label="Open Travel File" data-aria-ko="여행파일 앱 열기" data-aria-en="Open Travel File"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="app-privacy" href="https://kiyoung762-design.github.io/travel-file/privacy.html" target="_blank" rel="noopener noreferrer" data-ko="개인정보" data-en="Privacy">Privacy</a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card app-card--video" data-cat="video" data-search="fun-file 꿀잼파일 fun file 예능 · 웃음 comedy · fun 예능·웃긴 영상. comedy and fun clips, one at a time. 118편 118 videos">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/fun-file.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="꿀잼파일" data-en="Fun File">Fun File</h4>
+            <span class="app-badge" data-ko="예능 · 웃음" data-en="Comedy · Fun">Comedy · Fun</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="예능·웃긴 영상." data-en="Comedy and fun clips, one at a time.">Comedy and fun clips, one at a time.</p>
+        <div class="app-foot">
+        <span class="episode"><b>118</b><span data-ko="편" data-en="videos">videos</span></span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/fun-file/" target="_blank" rel="noopener noreferrer" aria-label="Open Fun File" data-aria-ko="꿀잼파일 앱 열기" data-aria-en="Open Fun File"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="app-privacy" href="https://kiyoung762-design.github.io/fun-file/privacy.html" target="_blank" rel="noopener noreferrer" data-ko="개인정보" data-en="Privacy">Privacy</a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card app-card--video" data-cat="video" data-search="adult-counsel 어른의 상담실 adult counsel 성건강 · 심리 adult · psychology 전문의 성건강·중년 활력·부부 소통·연애 심리. specialist advice on adult health, midlife energy, couples&#x27; communication and relationship psychology. 76편 76 videos">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/adult-counsel.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="어른의 상담실" data-en="Adult Counsel">Adult Counsel</h4>
+            <span class="app-badge" data-ko="성건강 · 심리" data-en="Adult · Psychology">Adult · Psychology</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="전문의 성건강·중년 활력·부부 소통·연애 심리." data-en="Specialist advice on adult health, midlife energy, couples&#x27; communication and relationship psychology.">Specialist advice on adult health, midlife energy, couples&#x27; communication and relationship psychology.</p>
+        <div class="app-foot">
+        <span class="episode"><b>76</b><span data-ko="편" data-en="videos">videos</span></span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/adult-counsel/" target="_blank" rel="noopener noreferrer" aria-label="Open Adult Counsel" data-aria-ko="어른의 상담실 앱 열기" data-aria-en="Open Adult Counsel"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="app-privacy" href="https://kiyoung762-design.github.io/adult-counsel/privacy.html" target="_blank" rel="noopener noreferrer" data-ko="개인정보" data-en="Privacy">Privacy</a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card app-card--video" data-cat="video" data-search="bullyun-file 불륜썰 affair stories 썰 · 상담 stories · advice 사이다 썰, 변호사 상담, 드라마 요약, 현실 고민. affair and revenge stories, lawyer consultations, drama recaps and real-life dilemmas. 76편 76 videos">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/bullyun-file.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="불륜썰" data-en="Affair Stories">Affair Stories</h4>
+            <span class="app-badge" data-ko="썰 · 상담" data-en="Stories · Advice">Stories · Advice</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="사이다 썰, 변호사 상담, 드라마 요약, 현실 고민." data-en="Affair and revenge stories, lawyer consultations, drama recaps and real-life dilemmas.">Affair and revenge stories, lawyer consultations, drama recaps and real-life dilemmas.</p>
+        <div class="app-foot">
+        <span class="episode"><b>76</b><span data-ko="편" data-en="videos">videos</span></span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/bullyun-file/" target="_blank" rel="noopener noreferrer" aria-label="Open Affair Stories" data-aria-ko="불륜썰 앱 열기" data-aria-en="Open Affair Stories"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="app-privacy" href="https://kiyoung762-design.github.io/bullyun-file/privacy.html" target="_blank" rel="noopener noreferrer" data-ko="개인정보" data-en="Privacy">Privacy</a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card app-card--video" data-cat="video" data-search="cider-file 사이다썰 cider stories 사이다 · 복수 revenge · drama 갑질·진상·시댁 사이다, 인생 역전·복수 참교육. satisfying revenge stories about bullies, in-laws and life comebacks. 76편 76 videos">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/cider-file.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="사이다썰" data-en="Cider Stories">Cider Stories</h4>
+            <span class="app-badge" data-ko="사이다 · 복수" data-en="Revenge · Drama">Revenge · Drama</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="갑질·진상·시댁 사이다, 인생 역전·복수 참교육." data-en="Satisfying revenge stories about bullies, in-laws and life comebacks.">Satisfying revenge stories about bullies, in-laws and life comebacks.</p>
+        <div class="app-foot">
+        <span class="episode"><b>76</b><span data-ko="편" data-en="videos">videos</span></span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/cider-file/" target="_blank" rel="noopener noreferrer" aria-label="Open Cider Stories" data-aria-ko="사이다썰 앱 열기" data-aria-en="Open Cider Stories"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="app-privacy" href="https://kiyoung762-design.github.io/cider-file/privacy.html" target="_blank" rel="noopener noreferrer" data-ko="개인정보" data-en="Privacy">Privacy</a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card app-card--video" data-cat="video" data-search="detective-file 명탐정파일 detective file 미스터리 · 추리 mystery · detective 미제사건 추적, 추리 반전, 프로파일링 미스터리. cold-case tracking, twist-filled mysteries and profiling stories. 76편 76 videos">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/detective-file.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="명탐정파일" data-en="Detective File">Detective File</h4>
+            <span class="app-badge" data-ko="미스터리 · 추리" data-en="Mystery · Detective">Mystery · Detective</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="미제사건 추적, 추리 반전, 프로파일링 미스터리." data-en="Cold-case tracking, twist-filled mysteries and profiling stories.">Cold-case tracking, twist-filled mysteries and profiling stories.</p>
+        <div class="app-foot">
+        <span class="episode"><b>76</b><span data-ko="편" data-en="videos">videos</span></span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/detective-file/" target="_blank" rel="noopener noreferrer" aria-label="Open Detective File" data-aria-ko="명탐정파일 앱 열기" data-aria-en="Open Detective File"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="app-privacy" href="https://kiyoung762-design.github.io/detective-file/privacy.html" target="_blank" rel="noopener noreferrer" data-ko="개인정보" data-en="Privacy">Privacy</a>
+          </span>
+        </div>
+      </article>
+      <article class="app-card app-card--video" data-cat="video" data-search="short-toon 단편만화파일 short toon 만화 · 애니 comics · animation 단편 애니·만화 — 감동·일상·판타지·괴담. short animation and comics — heartwarming, slice-of-life, fantasy and ghost stories. 76편 76 videos">
+        <div class="app-head">
+          <img class="app-icon app-icon--sm" src="../assets/apps/short-toon.png" alt="" width="40" height="40" loading="lazy">
+          <div class="app-id">
+            <h4 class="app-name" data-ko="단편만화파일" data-en="Short Toon">Short Toon</h4>
+            <span class="app-badge" data-ko="만화 · 애니" data-en="Comics · Animation">Comics · Animation</span>
+          </div>
+        </div>
+        <p class="app-desc" data-ko="단편 애니·만화 — 감동·일상·판타지·괴담." data-en="Short animation and comics — heartwarming, slice-of-life, fantasy and ghost stories.">Short animation and comics — heartwarming, slice-of-life, fantasy and ghost stories.</p>
+        <div class="app-foot">
+        <span class="episode"><b>76</b><span data-ko="편" data-en="videos">videos</span></span>
+          <span class="app-actions">
+          <a class="app-open" href="https://kiyoung762-design.github.io/short-toon/" target="_blank" rel="noopener noreferrer" aria-label="Open Short Toon" data-aria-ko="단편만화파일 앱 열기" data-aria-en="Open Short Toon"><span data-ko="열기" data-en="Open">Open</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="app-privacy" href="https://kiyoung762-design.github.io/short-toon/privacy.html" target="_blank" rel="noopener noreferrer" data-ko="개인정보" data-en="Privacy">Privacy</a>
+          </span>
+        </div>
+      </article>
+          </div>
+        </section>
 
         <div class="empty" id="emptyState" hidden>
           <p class="empty-title" data-ko="검색 결과가 없습니다." data-en="No apps found.">No apps found.</p>
@@ -686,32 +1123,36 @@
         <div class="section-head">
           <p class="eyebrow">PRIVACY</p>
           <h2 class="section-title" id="privacyTitle" data-ko="개인정보처리방침" data-en="Privacy policy">Privacy policy</h2>
-          <p class="section-desc" data-ko="다온소프트의 각 앱이 운영하는 개인정보처리방침입니다. 본 홈페이지는 회원가입·로그인이 없으며 방문자의 개인정보를 수집하지 않습니다." data-en="Privacy policies operated by DAONSOFT apps. This website has no sign-up or login and does not collect visitors' personal information.">Privacy policies operated by DAONSOFT apps. This website has no sign-up or login and does not collect visitors' personal information.</p>
+          <p class="section-desc" data-ko="다온소프트의 각 앱이 운영하는 개인정보처리방침 23개를 한곳에 모았습니다." data-en="All 23 privacy policies operated by DAONSOFT apps, in one place.">All 23 privacy policies operated by DAONSOFT apps, in one place.</p>
+        </div>
+        <div class="privacy-note">
+          <span class="privacy-note-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+          <p data-ko="본 홈페이지는 회원가입·로그인이 없으며 방문자의 개인정보를 수집하지 않습니다." data-en="This website does not require sign-up or login and does not collect visitors' personal information.">This website does not require sign-up or login and does not collect visitors' personal information.</p>
         </div>
         <div class="privacy-grid">
-        <a class="privacy-link" href="https://kiyoung762-design.github.io/docuhub/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/docuhub.png" alt="" width="24" height="24" loading="lazy"><span data-ko="서식왕" data-en="Seosikwang">Seosikwang</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a class="privacy-link" href="https://kiyoung762-design.github.io/panrye/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/panrye.png" alt="" width="24" height="24" loading="lazy"><span data-ko="세모판" data-en="Semopan">Semopan</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a class="privacy-link" href="https://kiyoung762-design.github.io/retroon/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/retroon.png" alt="" width="24" height="24" loading="lazy"><span data-ko="루미 (LUMI)" data-en="LUMI">LUMI</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a class="privacy-link" href="https://kiyoung762-design.github.io/toiletsos/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/toiletsos.png" alt="" width="24" height="24" loading="lazy"><span data-ko="급똥" data-en="Geupddong">Geupddong</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a class="privacy-link" href="https://kiyoung762-design.github.io/Eventmoa/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/Eventmoa.png" alt="" width="24" height="24" loading="lazy"><span data-ko="산타박스" data-en="Santa Box">Santa Box</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a class="privacy-link" href="https://kiyoung762-design.github.io/gogieopso/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/gogieopso.png" alt="" width="24" height="24" loading="lazy"><span data-ko="고기없소" data-en="Gogieopso">Gogieopso</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a class="privacy-link" href="https://kiyoung762-design.github.io/danceshorts/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/danceshorts.png" alt="" width="24" height="24" loading="lazy"><span data-ko="사건파일" data-en="Case File">Case File</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a class="privacy-link" href="https://kiyoung762-design.github.io/homerun-file/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/homerun-file.png" alt="" width="24" height="24" loading="lazy"><span data-ko="홈런파일" data-en="Home Run File">Home Run File</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a class="privacy-link" href="https://kiyoung762-design.github.io/mukbang-file/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/mukbang-file.png" alt="" width="24" height="24" loading="lazy"><span data-ko="먹방파일" data-en="Mukbang File">Mukbang File</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a class="privacy-link" href="https://kiyoung762-design.github.io/fun-file/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/fun-file.png" alt="" width="24" height="24" loading="lazy"><span data-ko="꿀잼파일" data-en="Fun File">Fun File</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a class="privacy-link" href="https://kiyoung762-design.github.io/travel-file/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/travel-file.png" alt="" width="24" height="24" loading="lazy"><span data-ko="여행파일" data-en="Travel File">Travel File</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a class="privacy-link" href="https://kiyoung762-design.github.io/fishing-file/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/fishing-file.png" alt="" width="24" height="24" loading="lazy"><span data-ko="낚시파일" data-en="Fishing File">Fishing File</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a class="privacy-link" href="https://kiyoung762-design.github.io/love-file/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/love-file.png" alt="" width="24" height="24" loading="lazy"><span data-ko="썰파일" data-en="Story File">Story File</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a class="privacy-link" href="https://kiyoung762-design.github.io/chumssem/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/chumssem.png" alt="" width="24" height="24" loading="lazy"><span data-ko="춤쌤" data-en="Chumssem">Chumssem</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a class="privacy-link" href="https://kiyoung762-design.github.io/movie-file/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/movie-file.png" alt="" width="24" height="24" loading="lazy"><span data-ko="영화파일" data-en="Movie File">Movie File</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a class="privacy-link" href="https://kiyoung762-design.github.io/bullyun-file/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/bullyun-file.png" alt="" width="24" height="24" loading="lazy"><span data-ko="불륜썰" data-en="Affair Stories">Affair Stories</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a class="privacy-link" href="https://kiyoung762-design.github.io/detective-file/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/detective-file.png" alt="" width="24" height="24" loading="lazy"><span data-ko="명탐정파일" data-en="Detective File">Detective File</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a class="privacy-link" href="https://kiyoung762-design.github.io/short-toon/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/short-toon.png" alt="" width="24" height="24" loading="lazy"><span data-ko="단편만화파일" data-en="Short Toon">Short Toon</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a class="privacy-link" href="https://kiyoung762-design.github.io/cider-file/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/cider-file.png" alt="" width="24" height="24" loading="lazy"><span data-ko="사이다썰" data-en="Cider Stories">Cider Stories</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a class="privacy-link" href="https://kiyoung762-design.github.io/adult-counsel/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/adult-counsel.png" alt="" width="24" height="24" loading="lazy"><span data-ko="어른의 상담실" data-en="Adult Counsel">Adult Counsel</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a class="privacy-link" href="https://kiyoung762-design.github.io/fuel-on/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/fuel-on.png" alt="" width="24" height="24" loading="lazy"><span data-ko="차밥" data-en="Chabap">Chabap</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a class="privacy-link" href="https://kiyoung762-design.github.io/saju-on/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/saju-on.png" alt="" width="24" height="24" loading="lazy"><span data-ko="운명(運命)" data-en="Unmyeong">Unmyeong</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a class="privacy-link" href="https://kiyoung762-design.github.io/damsaeng/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/damsaeng.png" alt="" width="24" height="24" loading="lazy"><span data-ko="담생(來生)" data-en="Damsaeng">Damsaeng</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="privacy-link" href="https://kiyoung762-design.github.io/docuhub/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/docuhub.png" alt="" width="24" height="24" loading="lazy"><span data-ko="서식왕" data-en="Seosikwang">Seosikwang</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="privacy-link" href="https://kiyoung762-design.github.io/panrye/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/panrye.png" alt="" width="24" height="24" loading="lazy"><span data-ko="세모판" data-en="Semopan">Semopan</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="privacy-link" href="https://kiyoung762-design.github.io/retroon/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/retroon.png" alt="" width="24" height="24" loading="lazy"><span data-ko="루미 (LUMI)" data-en="LUMI">LUMI</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="privacy-link" href="https://kiyoung762-design.github.io/toiletsos/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/toiletsos.png" alt="" width="24" height="24" loading="lazy"><span data-ko="급똥" data-en="Geupddong">Geupddong</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="privacy-link" href="https://kiyoung762-design.github.io/Eventmoa/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/Eventmoa.png" alt="" width="24" height="24" loading="lazy"><span data-ko="산타박스" data-en="Santa Box">Santa Box</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="privacy-link" href="https://kiyoung762-design.github.io/gogieopso/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/gogieopso.png" alt="" width="24" height="24" loading="lazy"><span data-ko="고기없소" data-en="Gogieopso">Gogieopso</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="privacy-link" href="https://kiyoung762-design.github.io/danceshorts/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/danceshorts.png" alt="" width="24" height="24" loading="lazy"><span data-ko="사건파일" data-en="Case File">Case File</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="privacy-link" href="https://kiyoung762-design.github.io/homerun-file/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/homerun-file.png" alt="" width="24" height="24" loading="lazy"><span data-ko="홈런파일" data-en="Home Run File">Home Run File</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="privacy-link" href="https://kiyoung762-design.github.io/mukbang-file/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/mukbang-file.png" alt="" width="24" height="24" loading="lazy"><span data-ko="먹방파일" data-en="Mukbang File">Mukbang File</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="privacy-link" href="https://kiyoung762-design.github.io/fun-file/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/fun-file.png" alt="" width="24" height="24" loading="lazy"><span data-ko="꿀잼파일" data-en="Fun File">Fun File</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="privacy-link" href="https://kiyoung762-design.github.io/travel-file/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/travel-file.png" alt="" width="24" height="24" loading="lazy"><span data-ko="여행파일" data-en="Travel File">Travel File</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="privacy-link" href="https://kiyoung762-design.github.io/fishing-file/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/fishing-file.png" alt="" width="24" height="24" loading="lazy"><span data-ko="낚시파일" data-en="Fishing File">Fishing File</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="privacy-link" href="https://kiyoung762-design.github.io/love-file/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/love-file.png" alt="" width="24" height="24" loading="lazy"><span data-ko="썰파일" data-en="Story File">Story File</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="privacy-link" href="https://kiyoung762-design.github.io/chumssem/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/chumssem.png" alt="" width="24" height="24" loading="lazy"><span data-ko="춤쌤" data-en="Chumssem">Chumssem</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="privacy-link" href="https://kiyoung762-design.github.io/movie-file/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/movie-file.png" alt="" width="24" height="24" loading="lazy"><span data-ko="영화파일" data-en="Movie File">Movie File</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="privacy-link" href="https://kiyoung762-design.github.io/bullyun-file/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/bullyun-file.png" alt="" width="24" height="24" loading="lazy"><span data-ko="불륜썰" data-en="Affair Stories">Affair Stories</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="privacy-link" href="https://kiyoung762-design.github.io/detective-file/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/detective-file.png" alt="" width="24" height="24" loading="lazy"><span data-ko="명탐정파일" data-en="Detective File">Detective File</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="privacy-link" href="https://kiyoung762-design.github.io/short-toon/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/short-toon.png" alt="" width="24" height="24" loading="lazy"><span data-ko="단편만화파일" data-en="Short Toon">Short Toon</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="privacy-link" href="https://kiyoung762-design.github.io/cider-file/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/cider-file.png" alt="" width="24" height="24" loading="lazy"><span data-ko="사이다썰" data-en="Cider Stories">Cider Stories</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="privacy-link" href="https://kiyoung762-design.github.io/adult-counsel/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/adult-counsel.png" alt="" width="24" height="24" loading="lazy"><span data-ko="어른의 상담실" data-en="Adult Counsel">Adult Counsel</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="privacy-link" href="https://kiyoung762-design.github.io/fuel-on/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/fuel-on.png" alt="" width="24" height="24" loading="lazy"><span data-ko="차밥" data-en="Chabap">Chabap</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="privacy-link" href="https://kiyoung762-design.github.io/saju-on/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/saju-on.png" alt="" width="24" height="24" loading="lazy"><span data-ko="운명(運命)" data-en="Unmyeong">Unmyeong</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="privacy-link" href="https://kiyoung762-design.github.io/damsaeng/privacy.html" target="_blank" rel="noopener noreferrer"><img src="../assets/apps/damsaeng.png" alt="" width="24" height="24" loading="lazy"><span data-ko="담생(來生)" data-en="Damsaeng">Damsaeng</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
         </div>
       </div>
     </section>

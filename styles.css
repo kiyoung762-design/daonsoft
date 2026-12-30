@@ -1101,6 +1101,8 @@ html[lang="en"] .episode { gap: 3px; }
   gap: 24px;
   align-items: stretch;
 }
+.contact-grid--single { grid-template-columns: minmax(0, 1fr); }
+.contact-grid--single .email-row { max-width: 520px; }
 
 .contact-card {
   position: relative;

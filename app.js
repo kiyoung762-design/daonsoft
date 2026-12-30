@@ -12,7 +12,7 @@
   // Dedicated entry pages set data-page-lang on <html>:
   //   /en/index.html -> "en" (always opens in English; KO goes back to ../)
   var PAGE_LANG = document.documentElement.getAttribute('data-page-lang');
-  var state = { lang: 'ko', cat: 'all', query: '' };
+  var state = { lang: 'ko', cat: 'all', query: '', focus: null, focusName: null };
 
   var L = {
     ko: {
@@ -103,6 +103,7 @@
     updateCopyLabel();
     updateMenuLabel();
     refreshFilter();
+    if (window.requestAnimationFrame) window.requestAnimationFrame(drawEcoLines);
     if (statusTimer && copyStatusEl.textContent) {
       copyStatusEl.textContent = l === 'en' ? L.en.copyOk : L.ko.copyOk;
     }
@@ -166,7 +167,14 @@
   var emptyState = $('#emptyState');
   var resetBtn = $('#resetFilter');
 
+  var ecoBar = $('#ecoFilterBar');
+  var ecoName = $('#ecoFilterName');
+  var ecoCount = $('#ecoFilterCount');
+  var ecoClear = $('#ecoFilterClear');
+  var clusters = $all('.eco-cluster');
+
   function matches(card) {
+    if (state.focus) return state.focus.indexOf(card.getAttribute('data-id')) !== -1;
     var cat = card.getAttribute('data-cat');
     if (state.cat !== 'all' && cat !== state.cat) return false;
     var q = state.query.trim().toLowerCase();
@@ -199,6 +207,24 @@
     if (resultCount) resultCount.textContent = L[state.lang].count(visible);
     if (emptyState) emptyState.hidden = visible !== 0;
     if (searchClear) searchClear.hidden = state.query.length === 0;
+    if (ecoBar) {
+      var on = !!state.focus;
+      ecoBar.hidden = !on;
+      if (on) {
+        var nm = state.focusName ? (state.focusName[state.lang] || state.focusName.ko) : '';
+        if (ecoName) ecoName.textContent = nm;
+        if (ecoCount) ecoCount.textContent = L[state.lang].count(visible);
+      }
+    }
+    var focusKey = state.focus ? state.focus.join(',') : '';
+    clusters.forEach(function (c) {
+      c.classList.toggle('is-focus', !!focusKey && c.getAttribute('data-focus') === focusKey);
+    });
+  }
+
+  function clearFocus() {
+    state.focus = null;
+    state.focusName = null;
   }
 
   function setTab(cat) {
@@ -218,6 +244,7 @@
         state.query = '';
         if (searchInput) searchInput.value = '';
       }
+      clearFocus();
       setTab(t.getAttribute('data-cat'));
       refreshFilter();
     });
@@ -239,6 +266,7 @@
       state.query = searchInput.value;
       if (state.query.trim()) {
         // Search across all apps regardless of the current tab
+        clearFocus();
         if (state.cat !== 'all') setTab('all');
       }
       refreshFilter();
@@ -255,6 +283,7 @@
     searchClear.addEventListener('click', function () {
       searchInput.value = '';
       state.query = '';
+      clearFocus();
       refreshFilter();
       searchInput.focus();
     });
@@ -263,10 +292,104 @@
     resetBtn.addEventListener('click', function () {
       state.query = '';
       if (searchInput) searchInput.value = '';
+      clearFocus();
       setTab('all');
       refreshFilter();
     });
   }
+
+  /* ── Ecosystem hub map: cluster filter + connector lines ── */
+  var ecoMap = document.getElementById('ecoMap');
+  var ecoSvg = document.getElementById('ecoLines');
+  var ecoCore = ecoMap ? $('.eco-core', ecoMap) : null;
+
+  function fx(n) { return Math.round(n * 10) / 10; }
+
+  function drawEcoLines() {
+    if (!ecoMap || !ecoSvg || !ecoCore) return;
+    var mr = ecoMap.getBoundingClientRect();
+    var w = ecoMap.clientWidth;
+    var h = ecoMap.clientHeight;
+    if (w < 10 || h < 10) return;
+    ecoSvg.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
+    var cr = ecoCore.getBoundingClientRect();
+    var cx = cr.left - mr.left + cr.width / 2;
+    var cy = cr.top - mr.top + cr.height / 2;
+    var r = cr.width / 2;
+    var mobile = window.matchMedia('(max-width: 900px)').matches;
+    var parts = [];
+
+    if (!mobile) {
+      clusters.forEach(function (c) {
+        var b = c.getBoundingClientRect();
+        var leftSide = c.classList.contains('eco-cluster--left');
+        var x1 = leftSide ? cx - r : cx + r;
+        var y1 = cy;
+        var x2 = leftSide ? (b.right - mr.left) : (b.left - mr.left);
+        var y2 = b.top - mr.top + b.height / 2;
+        var adx = Math.abs(x2 - x1) * 0.5;
+        var c1x = leftSide ? x1 - adx : x1 + adx;
+        var c2x = leftSide ? x2 + adx : x2 - adx;
+        parts.push('<path d="M' + fx(x1) + ' ' + fx(y1) + ' C' + fx(c1x) + ' ' + fx(y1) + ' ' + fx(c2x) + ' ' + fx(y2) + ' ' + fx(x2) + ' ' + fx(y2) + '"/>');
+        parts.push('<circle cx="' + fx(x2) + '" cy="' + fx(y2) + '" r="3"/>');
+      });
+    } else {
+      var spineX = 15;
+      var coreBottom = cr.bottom - mr.top;
+      var pts = clusters.map(function (c) {
+        var b = c.getBoundingClientRect();
+        return { y: b.top - mr.top + b.height / 2, left: b.left - mr.left };
+      });
+      var lastY = pts.length ? pts[pts.length - 1].y : coreBottom;
+      var elbowY = coreBottom + 14;
+      parts.push('<path d="M' + fx(cx) + ' ' + fx(coreBottom) + ' V' + fx(elbowY) + ' H' + spineX + ' V' + fx(lastY) + '"/>');
+      pts.forEach(function (o) {
+        parts.push('<circle cx="' + spineX + '" cy="' + fx(o.y) + '" r="3"/>');
+        parts.push('<path d="M' + spineX + ' ' + fx(o.y) + ' H' + fx(o.left) + '"/>');
+      });
+      parts.push('<circle cx="' + fx(cx) + '" cy="' + fx(coreBottom) + '" r="3"/>');
+    }
+    ecoSvg.innerHTML = parts.join('');
+  }
+
+  function scrollToApps() {
+    var apps = document.getElementById('apps');
+    if (!apps) return;
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    apps.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+  }
+
+  clusters.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var ids = (btn.getAttribute('data-focus') || '').split(',').filter(Boolean);
+      if (!ids.length) return;
+      state.focus = ids;
+      state.focusName = { ko: btn.getAttribute('data-name-ko') || '', en: btn.getAttribute('data-name-en') || '' };
+      state.query = '';
+      if (searchInput) searchInput.value = '';
+      setTab('all');
+      refreshFilter();
+      scrollToApps();
+    });
+  });
+  if (ecoClear) {
+    ecoClear.addEventListener('click', function () {
+      clearFocus();
+      refreshFilter();
+      scrollToApps();
+    });
+  }
+
+  var ecoResizeTimer = null;
+  window.addEventListener('resize', function () {
+    window.clearTimeout(ecoResizeTimer);
+    ecoResizeTimer = window.setTimeout(drawEcoLines, 120);
+  });
+  window.addEventListener('load', drawEcoLines);
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(function () { drawEcoLines(); }).catch(function () {});
+  }
+  drawEcoLines();
 
   /* ── Email copy ───────────────────────────────────────── */
   var copyBtn = $('#copyEmail');

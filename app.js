@@ -145,7 +145,7 @@
       }
     });
     window.addEventListener('resize', function () {
-      if (window.innerWidth > 860 && headerEl.classList.contains('nav-open')) setNavOpen(false);
+      if (window.innerWidth > 1000 && headerEl.classList.contains('nav-open')) setNavOpen(false);
     });
   }
 

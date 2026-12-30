@@ -1,14 +1,12 @@
 /* DAONSOFT official website — interactions
    - KO/EN language toggle
    - App showcase category tabs + search
-   - Email copy
    - Sticky header state + mobile navigation
 */
 (function () {
   'use strict';
 
   var STORAGE_KEY = 'daonsoft-lang';
-  var EMAIL = 'kiyoung762@gmail.com';
   // Dedicated entry pages set data-page-lang on <html>:
   //   /en/index.html -> "en" (always opens in English; KO goes back to ../)
   var PAGE_LANG = document.documentElement.getAttribute('data-page-lang');
@@ -17,19 +15,11 @@
   var L = {
     ko: {
       count: function (n) { return n.toLocaleString('ko-KR') + '개 앱'; },
-      copied: '복사됨',
-      copy: '복사',
-      copyOk: '이메일 주소가 복사되었습니다.',
-      copyFail: '복사에 실패했습니다. 주소를 직접 선택해 복사해 주세요.',
       menuOpen: '메뉴 열기',
       menuClose: '메뉴 닫기'
     },
     en: {
       count: function (n) { return n.toLocaleString('en-US') + (n === 1 ? ' app' : ' apps'); },
-      copied: 'Copied',
-      copy: 'Copy',
-      copyOk: 'Email address copied.',
-      copyFail: 'Copy failed. Please select the address and copy it manually.',
       menuOpen: 'Open menu',
       menuClose: 'Close menu'
     }
@@ -100,13 +90,9 @@
       try { localStorage.setItem(STORAGE_KEY, l); } catch (e) { /* ignore */ }
     }
 
-    updateCopyLabel();
     updateMenuLabel();
     refreshFilter();
     if (window.requestAnimationFrame) window.requestAnimationFrame(drawEcoLines);
-    if (statusTimer && copyStatusEl.textContent) {
-      copyStatusEl.textContent = l === 'en' ? L.en.copyOk : L.ko.copyOk;
-    }
   }
 
   /* ── Mobile nav ───────────────────────────────────────── */
@@ -390,75 +376,6 @@
     document.fonts.ready.then(function () { drawEcoLines(); }).catch(function () {});
   }
   drawEcoLines();
-
-  /* ── Email copy ───────────────────────────────────────── */
-  var copyBtn = $('#copyEmail');
-  var copyLabelEl = copyBtn ? $('.copy-label', copyBtn) : null;
-  var copyStatusEl = $('#copyStatus');
-  var copied = false;
-  var statusTimer = null;
-  var copiedTimer = null;
-
-  function updateCopyLabel() {
-    if (!copyLabelEl) return;
-    copyLabelEl.textContent = copied ? L[state.lang].copied : L[state.lang].copy;
-    if (copyBtn) copyBtn.setAttribute('aria-label', copied ? L[state.lang].copied : (state.lang === 'en' ? 'Copy email address' : '이메일 주소 복사'));
-  }
-
-  function legacyCopy(text) {
-    try {
-      var ta = document.createElement('textarea');
-      ta.value = text;
-      ta.setAttribute('readonly', '');
-      ta.style.position = 'fixed';
-      ta.style.top = '-1000px';
-      ta.style.opacity = '0';
-      document.body.appendChild(ta);
-      ta.select();
-      var ok = document.execCommand('copy');
-      document.body.removeChild(ta);
-      return ok;
-    } catch (e) {
-      return false;
-    }
-  }
-
-  function reportCopy(ok) {
-    if (!copyBtn) return;
-    var l = L[state.lang];
-    if (ok) {
-      copied = true;
-      copyBtn.classList.add('is-copied');
-      updateCopyLabel();
-      if (copyStatusEl) copyStatusEl.textContent = l.copyOk;
-      window.clearTimeout(copiedTimer);
-      copiedTimer = window.setTimeout(function () {
-        copied = false;
-        copyBtn.classList.remove('is-copied');
-        updateCopyLabel();
-      }, 2200);
-    } else {
-      if (copyStatusEl) copyStatusEl.textContent = l.copyFail;
-    }
-    window.clearTimeout(statusTimer);
-    statusTimer = window.setTimeout(function () {
-      if (copyStatusEl) copyStatusEl.textContent = '';
-    }, 4000);
-  }
-
-  if (copyBtn) {
-    copyBtn.addEventListener('click', function () {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(EMAIL).then(function () {
-          reportCopy(true);
-        }).catch(function () {
-          reportCopy(legacyCopy(EMAIL));
-        });
-      } else {
-        reportCopy(legacyCopy(EMAIL));
-      }
-    });
-  }
 
   /* ── Language switch buttons ──────────────────────────── */
   $all('.lang-switch button').forEach(function (btn) {
